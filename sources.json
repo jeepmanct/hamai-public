@@ -4634,6 +4634,12 @@
    "url": "https://orari.or.id/feed/",
    "kind": "community",
    "max": 5
+  },
+  {
+   "name": "N6QW",
+   "url": "https://n6qw.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 5
   }
  ],
  "hn_queries": [
