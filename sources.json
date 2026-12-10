@@ -4430,6 +4430,132 @@
    "url": "https://workbench.libsyn.com/rss",
    "kind": "podcast",
    "max": 5
+  },
+  {
+   "name": "vu3tyg (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWuTICb_dF8D3En5AZxB4OA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "so simple radio",
+   "url": "https://catsuperhet.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Skip Macaulay, VE6BGT (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCA60LZ-uHTS76_HVsh9HWjg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Dean Hansen (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAsRGDWkb_YbgYXu3Pdje5A",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "EA1CS - DX INFO",
+   "url": "https://ea1cs.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "OnAir-SDR releases",
+   "url": "https://github.com/adswill/OnAir-SDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Indiana QRP",
+   "url": "https://kb9bvn.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "ARISS - Amateur Radio on the ISS (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxm5Ca2y0HD_NxXlZWXv11A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "VFDB e.V.",
+   "url": "https://www.vfdb.org/aktuell/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Yagi Yard (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOScL_iGDb8yEuAONbUfPig",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Irish Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYdQDbxl0NTq7hKapcMueTg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ogden Amateur Radio Club W7SU (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWk5mCpQPOM67LCPjJ0605Q",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "G4NQX Amateur Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaHBJrx6HKIsjktgGAYpNWQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Kids Table (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3GR2EiTAXeIMVQ61Rqom8A",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Official 145Alive",
+   "url": "https://145alive.com/news/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VK3FS",
+   "url": "https://vk3fs.com/feed/",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "Youngsters On The Air",
+   "url": "https://www.ham-yota.com/feed/",
+   "kind": "community",
+   "max": 10
+  },
+  {
+   "name": "Youth on the Air (Americas)",
+   "url": "https://youthontheair.org/feed/",
+   "kind": "community",
+   "max": 10
+  },
+  {
+   "name": "G4DBN",
+   "url": "https://www.g4dbn.uk/?feed=rss2",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "Daniel Estévez",
+   "url": "https://destevez.net/feed/",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "ICQ Podcast news",
+   "url": "https://www.icqpodcast.com/news?format=rss",
+   "kind": "news",
+   "max": 10
   }
  ],
  "hn_queries": [
