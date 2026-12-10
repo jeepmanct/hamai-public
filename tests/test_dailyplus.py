@@ -38,6 +38,7 @@ class Layout(unittest.TestCase):
 
 class Today(unittest.TestCase):
     def test_parts_and_missing_parts(self):
+        ct_station.use(self)
         now = datetime(2026, 12, 4, 13, 0, tzinfo=timezone.utc)
         self.assertEqual(dailyplus.on_air({}, {}, {}, now), {})
         self.assertEqual(dailyplus.render_on_air({}), ("", ""))

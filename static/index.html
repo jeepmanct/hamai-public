@@ -1097,7 +1097,7 @@ const k = n => n >= 1e6 ? (n / 1e6).toFixed(2) + 'M' : n >= 1e3 ? (n / 1e3).toFi
         <tr><td>Export</td><td><a href="/api/export/opml" download>Sources (OPML)</a> · <a href="/api/export/saved.json" download>Saved (JSON)</a> · <a href="/api/export/saved.csv" download>Saved (CSV)</a></td></tr>
         <tr><td>RSS feed</td><td>${a.feed_token ? `<a href="/feed.xml?token=${esc(a.feed_token)}">feed.xml</a> <span class="meta">(top stories; the token lets a feed reader in without the login)</span>` : 'off'}</td></tr>
         <tr><td>Weekly roundup</td><td>${sys.weekly ? 'on (Sundays)' : 'off'}</td></tr>
-        <tr><td>Daily digest</td><td>${esc(sys.digest_time || '')} ET to ${esc((sys.digest_to || []).join(', '))}${sys.digest_last_sent ? ' · last sent ' + esc(sys.digest_last_sent) : ' · not sent yet'}</td></tr>
+        <tr><td>Daily digest</td><td>${esc(sys.digest_time || '')} ${esc(sys.tz_label || '')} to ${esc((sys.digest_to || []).join(', '))}${sys.digest_last_sent ? ' · last sent ' + esc(sys.digest_last_sent) : ' · not sent yet'}</td></tr>
       </table></div>
     <div class="card" id="addsrc"><h3>Add a source</h3>
       <form id="addsrcform" style="display:flex;gap:8px;flex-wrap:wrap"><input id="addsrcurl" type="text" inputmode="url" autocapitalize="off" autocomplete="off" placeholder="Site, blog or feed address" aria-label="Site or feed address" style="flex:1;min-width:200px"><button class="btn" type="submit">Scan</button> <button class="btn" type="button" id="asClear">Clear</button></form>
@@ -1863,12 +1863,12 @@ document.addEventListener('click', e => {
 
 async function localTab() {
   const d = await get('/api/local'), now = Date.now();
-  const when = iso => new Date(iso).toLocaleString([], {weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York'});
+  const when = iso => new Date(iso).toLocaleString([], {weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: d.tz});
   const rel = iso => { const m = (new Date(iso) - now) / 60000; return m < 60 ? `in ${Math.max(1, m | 0)} min` : m < 1440 ? `in ${Math.round(m / 60)} h` : `in ${Math.round(m / 1440)} d`; };
   const lvl = d.level || '', quiet = /level\s*0/i.test(lvl);
   const nrow = x => `<tr><td style="white-space:nowrap" class="meta">${esc(when(x.start))}<div>${x.live ? '<span class="ok">on now</span>' : esc(rel(x.start))}</div></td><td><b>${esc(x.name)}</b><div class="meta">${esc(x.where)}</div>${x.desc ? `<div class="meta">${esc(x.desc)}</div>` : ''}</td></tr>`;
   const prow = p => `<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a><div class="meta">${esc(p.source)} · ${ago(p.published)}</div></td></tr>`;
-  $('#main').innerHTML = `<div class="meta" style="margin-bottom:10px">${esc(d.area)}: weather alerts, this week's nets and local posts. Net times are Eastern. ${esc(d.credit)}${d.errors.length ? ` <span class="bad">Partly unavailable: ${esc(d.errors.join(', '))}</span>` : ''}</div>
+  $('#main').innerHTML = `<div class="meta" style="margin-bottom:10px">${esc(d.area)}: weather alerts, this week's nets and local posts. Net times are ${esc(d.tz_label || 'local')}. ${esc(d.credit)}${d.errors.length ? ` <span class="bad">Partly unavailable: ${esc(d.errors.join(', '))}</span>` : ''}</div>
     <div class="card"${d.ct ? '' : ' hidden'}><h3 style="margin-top:0">CT ARES status</h3>${lvl ? `<div style="font-size:18px" class="${quiet ? 'ok' : 'bad'}"><b>${esc(lvl)}</b></div>` : '<div class="empty">Could not read the status from ctares.org.</div>'}<div class="meta" style="margin-top:4px"><a href="${esc(d.level_src)}" target="_blank" rel="noopener">ctares.org</a> · <a href="https://ctares.org/activation-levels/" target="_blank" rel="noopener">what the levels mean</a></div></div>
     <div class="card" style="margin-top:12px"><h3 style="margin-top:0">NWS alerts${d.zone ? ' ' + esc(d.zone) : ' (set nws_zone in config.toml)'}${d.alerts.length ? ` <span class="bad">· ${d.alerts.length}</span>` : ''}</h3>${d.alerts.length ? d.alerts.map(a => `<div style="margin:6px 0"><b class="${/extreme|severe/i.test(a.severity) ? 'bad' : ''}">${esc(a.event)}</b><div class="meta">${esc(a.headline)}</div></div>`).join('') : '<div class="empty">No active alerts.</div>'}<div class="meta" style="margin-top:4px"><a href="https://www.weather.gov/okx/" target="_blank" rel="noopener">NWS New York (Upton)</a></div></div>
     ${(() => { const R = d.repeaters || []; if (!R.length) return '';
@@ -1977,7 +1977,7 @@ async function loadNotifs() {
     ${n.has_topic ? '' : '<div class="banner">No ntfy topic set in config.toml, so nothing can be pushed.</div>'}
     <div class="meta" style="margin-bottom:8px">Choose what reaches your phone. Outages and hub problems always break through quiet hours. ${n.queued ? n.queued + ' waiting to be delivered.' : ''}</div>
     <label class="meta" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><input type="checkbox" id="nq" ${s.quiet.on ? 'checked' : ''} style="width:18px;height:18px"> Quiet hours from
-      <input type="time" id="nqs" value="${esc(s.quiet.start)}"> to <input type="time" id="nqe" value="${esc(s.quiet.end)}"> <span>(Eastern; held pushes arrive when it ends)</span></label>
+      <input type="time" id="nqs" value="${esc(s.quiet.start)}"> to <input type="time" id="nqe" value="${esc(s.quiet.end)}"> <span>(${esc(n.tz_label || 'local')}; held pushes arrive when it ends)</span></label>
     ${n.suggest && n.suggest.length ? `<div class="banner" style="margin-top:8px">${n.suggest.map(x => `${esc(x.label.split(' (')[0])} pushed ${x.week} times this week`).join(' · ')}. <button class="chip" id="nsug">Move to the daily digest</button></div>` : ''}
     <table class="t" style="margin-top:8px"><tr><th>Type</th><th class="r">7 d</th><th class="r">28 d</th><th class="r">Mode</th></tr>${n.types.map(t => { const st = (n.stats || []).find(x => x.kind === t.kind) || {week: 0, month: 0}; return `<tr><td>${esc(t.label)}${t.urgent ? ' <span class="meta">(urgent)</span>' : ''}${st.last_title ? `<div class="meta" title="most recent">${esc(st.last_title.slice(0, 60))}</div>` : ''}</td><td class="r">${st.week}</td><td class="r">${st.month}</td><td class="r"><select data-ntype="${esc(t.kind)}" aria-label="${esc(t.label)}">
       ${[['now', 'Push now'], ['digest', 'Daily digest'], ['off', 'Off']].map(([v, l]) => `<option value="${v}" ${(s.types[t.kind] || 'now') === v ? 'selected' : ''}>${l}</option>`).join('')}</select></td></tr>`; }).join('')}</table>

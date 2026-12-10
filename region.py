@@ -1,6 +1,9 @@
 """Where this station is, read from config.toml. Nothing here is required: with no settings the CT-only and area-only
 features are simply off, and distances are measured from ARRL headquarters in Newington, CT."""
+import os
 import tomllib
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import db
 
@@ -29,6 +32,23 @@ NEAR_STATES = {s.upper() for s in _C.get("near_states", [])} | ({STATE} if STATE
 NEAR_STATE_NAMES = sorted(STATE_NAMES[s] for s in NEAR_STATES if s in STATE_NAMES)
 NWS_ZONE = str(_C.get("nws_zone", "")).strip().upper()
 LOCAL_WORDS = [str(w) for w in _C.get("local_words", [])] or ([STATE_NAME] if STATE_NAME else [])
+
+
+def _zone(name):
+    """The `timezone` setting, else this machine's own zone, else US Eastern."""
+    link = os.path.realpath("/etc/localtime")
+    for n in (name, link.split("zoneinfo/", 1)[1] if "zoneinfo/" in link else ""):
+        if n:
+            try:
+                return n, ZoneInfo(n)
+            except (KeyError, ValueError, OSError):
+                print(f"region: unknown time zone {n!r}")
+    return "America/New_York", ZoneInfo("America/New_York")
+
+
+TZ_NAME, TZ = _zone(str(_C.get("timezone", "")).strip())
+US_LABELS = {"America/New_York": "ET", "America/Chicago": "CT", "America/Denver": "MT", "America/Los_Angeles": "PT"}
+TZ_LABEL = US_LABELS.get(TZ_NAME) or datetime.now(TZ).strftime("%Z")
 try:
     HOME = (float(_C["qth_lat"]), float(_C["qth_lon"]))
 except (KeyError, TypeError, ValueError):

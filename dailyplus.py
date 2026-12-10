@@ -9,10 +9,9 @@ import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
 
 import region
-LOCAL = ZoneInfo("America/New_York")
+LOCAL = region.TZ
 WINDOW_S = 26 * 3600
 PER_SECTION, TOP_PER_SOURCE, MORE_PER_SOURCE, TOP_FIRST = 3, 2, 2, 10
 

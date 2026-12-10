@@ -12,6 +12,7 @@
 #   --callsign CALL    your callsign (otherwise asked; optional)
 #   --grid GRID        Maidenhead grid square, for beam headings and distance (otherwise asked; optional)
 #   --state XX         US state, two letters, for nearby contests and hamfests (otherwise asked; optional)
+#   --timezone ZONE    e.g. America/Chicago (otherwise this machine's zone)
 #   --semantic         also set up "search by meaning" (fastembed in .venv-embed, ~300 MB download)
 #   --no-apt           do not install system packages
 #   --no-cron          do not touch the crontab
@@ -22,7 +23,7 @@ set -euo pipefail
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$DIR"
-API_KEY=""; PASSWORD=""; EMAIL=""; CALLSIGN=""; GRID=""; STATE=""; SEMANTIC=0; APT=1; CRON=1; START=1; ASK=1; PRINT=0
+API_KEY=""; PASSWORD=""; EMAIL=""; CALLSIGN=""; GRID=""; STATE=""; TZNAME=""; SEMANTIC=0; APT=1; CRON=1; START=1; ASK=1; PRINT=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --api-key) API_KEY="$2"; shift ;;
@@ -31,13 +32,14 @@ while [ $# -gt 0 ]; do
     --callsign) CALLSIGN="$2"; shift ;;
     --grid) GRID="$2"; shift ;;
     --state) STATE="$2"; shift ;;
+    --timezone) TZNAME="$2"; shift ;;
     --semantic) SEMANTIC=1 ;;
     --no-apt) APT=0 ;;
     --no-cron) CRON=0 ;;
     --no-start) START=0 ;;
     --print-cron) PRINT=1 ;;
     -y|--yes) ASK=0 ;;
-    -h|--help) sed -n '2,22p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,23p' "$0"; exit 0 ;;
     *) echo "unknown option: $1" >&2; exit 2 ;;
   esac
   shift
@@ -82,6 +84,24 @@ if [ ! -f config.toml ]; then
       -e "s|@FEED_TOKEN@|$(python3 -c 'import secrets;print(secrets.token_urlsafe(24))')|" config.example.toml > config.toml
   chmod 600 config.toml
   echo "created config.toml (random feed token and ntfy topic)"
+  if [ -z "$TZNAME" ]; then
+    TZNAME="$(timedatectl show -p Timezone --value 2>/dev/null || cat /etc/timezone 2>/dev/null || true)"
+    if [ "$ASK" = 1 ]; then read -r -p "Time zone [${TZNAME:-America/New_York}]: " REPLY; TZNAME="${REPLY:-$TZNAME}"; fi
+  fi
+  python3 - "$TZNAME" <<'EOF'
+import re, sys
+from zoneinfo import ZoneInfo
+name = sys.argv[1].strip()
+try:
+    ZoneInfo(name)
+except Exception:
+    if name:
+        print(f"'{name}' is not a time zone name (like America/Chicago); the system zone will be used")
+else:
+    s = open("config.toml").read()
+    s = re.sub(r"^(# )?timezone\s*=.*$", f'timezone = "{name}"', s, count=1, flags=re.M)
+    open("config.toml", "w").write(s)
+EOF
   if [ "$ASK" = 1 ]; then
     [ -n "$CALLSIGN" ] || read -r -p "Your callsign (Enter to skip): " CALLSIGN
     [ -n "$GRID" ] || read -r -p "Your grid square, e.g. FN31 (Enter to skip): " GRID

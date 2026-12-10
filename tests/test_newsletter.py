@@ -8,6 +8,8 @@ from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import newsletter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ct_station
 import share
 
 
@@ -43,6 +45,7 @@ class Invite(unittest.TestCase):
 
 class Sections(unittest.TestCase):
     def test_email_sections(self):
+        ct_station.use(self)
         n = {"contests": [{"name": "ARRL Sweepstakes SSB", "url": "https://c/1", "start": "2026-11-21T21:00Z", "end": "2026-11-23T03:00Z", "near": False}],
              "dxpeditions": [{"call": "3X4U", "where": "Guinea", "dates": "Nov 11-24, 2026", "url": "https://d/1", "live": True, "best": "10m", "bearing": 100, "start": "2026-11-11"}],
              "software": [{"program": "Hamlib", "version": "4.7", "url": "https://s/1", "notes": "Fixes <b>"}],

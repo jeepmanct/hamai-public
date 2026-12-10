@@ -19,13 +19,13 @@ git clone https://github.com/jeepmanct/hamai-public ~/hamai
 cd ~/hamai && ./install.sh
 ```
 
-The installer asks for your callsign, grid square, state, a Claude API key and a panel password (all optional), installs the few system packages it needs (using `sudo`), builds the database, runs the tests, adds the scheduled jobs to your crontab, starts the web panel and does a first collection. Running it again is safe: it keeps your settings.
+The installer asks for your callsign, grid square, state, time zone, a Claude API key and a panel password (all optional), installs the few system packages it needs (using `sudo`), builds the database, runs the tests, adds the scheduled jobs to your crontab, starts the web panel and does a first collection. Running it again is safe: it keeps your settings.
 
 When it finishes, open `http://<your-pi>:8765/` from a device on your network.
 
 > **Security:** without a panel password, anyone on your network can read the panel. Do not forward port 8765 to the internet. For remote access use [Tailscale](https://tailscale.com/).
 
-Installer options: `--callsign`, `--grid`, `--state`, `--api-key`, `--password`, `--email`, `--semantic` (search by meaning, about 300 MB), `--no-apt`, `--no-cron`, `--no-start`, `--print-cron`, `-y` (ask nothing).
+Installer options: `--callsign`, `--grid`, `--state`, `--timezone`, `--api-key`, `--password`, `--email`, `--semantic` (search by meaning, about 300 MB), `--no-apt`, `--no-cron`, `--no-start`, `--print-cron`, `-y` (ask nothing).
 
 ## What it does
 
@@ -73,11 +73,12 @@ Without a Claude API key it runs on keyword tagging, with no AI summaries or Ask
 
 All settings live in `config.toml`, created by the installer from `config.example.toml`, which explains each one.
 
+- **Time zone:** `timezone`, such as `America/Chicago`. It sets email send times, net schedules and quiet hours. Without it, the Pi's own zone is used. The scheduled jobs in your crontab run on the Pi's clock, so keep the two the same unless you have a reason not to.
 - **Your area:** `owner_name`, `qth_lat`, `qth_lon`, `home_state`, `nws_zone`, `licensee_zips`.
 - **Local nets and repeaters:** edit `local_nets.json` and `local_repeaters.json` (formats below).
 - **Local feeds:** add `"local": true` to a feed in `sources.json`.
 
-`local_nets.json`, with times in US Eastern:
+`local_nets.json`, with times in your time zone:
 
 ```json
 {"events": [{"name": "Club net", "start": "20260106T200000", "rrule": "FREQ=WEEKLY;BYDAY=TU", "mins": 30,
@@ -125,7 +126,6 @@ If you have edited `sources.json` or the local JSON files, run `git stash` befor
 
 ## Limits
 
-- Times are shown in US Eastern in several places, including email send times and net schedules.
 - Nearby contests, hamfests and the new-licensee list assume a US station.
 - The CT ARES status panel works only for Connecticut.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Daily TLDR-style ham radio digest by email (SMTP settings in mail.conf, password in mail-password.txt).
 
-  digest.py --if-due        cron mode: once per day from send_time (US Eastern) for 3 hours
+  digest.py --if-due        cron mode: once per day from send_time (the `timezone` setting) for 3 hours
   digest.py --out x.eml     build and save instead of sending
   digest.py --force         send now
 """
@@ -16,12 +16,12 @@ import time
 import tomllib
 from email.message import EmailMessage
 from email.utils import formatdate, make_msgid
-from zoneinfo import ZoneInfo
 
 import db
+import region
 
 MAIL_DIR = db.ROOT
-LOCAL = ZoneInfo("America/New_York")
+LOCAL = region.TZ
 STATE = db.ROOT / ".digest-sent"
 STATE_WEEKLY = db.ROOT / ".digest-weekly-sent"
 

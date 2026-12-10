@@ -1,6 +1,7 @@
 # HamAI settings. install.sh copies this to config.toml (git-ignored) and fills in the secrets.
 # SMTP settings for the email digest live in mail.conf + mail-password.txt (both git-ignored).
 # Your station. All optional: features that need a setting stay off without it.
+# timezone = "America/Chicago"   # for send times, net schedules and quiet hours (default: this machine's own zone)
 # owner_name = "N0CALL"          # your callsign
 # qth_lat = 41.71                # beam headings and distance are measured from here (default: ARRL HQ, Newington CT)
 # qth_lon = -72.73
@@ -15,7 +16,7 @@
 # websdr_name = "WebSDR"
 
 recipients = []                  # email digest goes only here; leave empty until mail.conf is set up
-send_time = "07:30"              # US Eastern; sent once a day, retried for 3 hours
+send_time = "07:30"              # in your time zone; sent once a day, retried for 3 hours
 top_n = 12
 public_url = ""                  # "Open the full hub" link in the email, e.g. your Tailscale URL
 monthly_budget_usd = 10          # Claude API spend guard: enrich.py falls back to keyword tags once this month's API spend reaches it

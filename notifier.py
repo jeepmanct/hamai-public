@@ -9,14 +9,14 @@ import json
 import sys
 import time
 import tomllib
-from zoneinfo import ZoneInfo
 import datetime as dt
 
 import requests
 
 import db
+import region
 
-LOCAL = ZoneInfo("America/New_York")
+LOCAL = region.TZ
 TYPES = {   # kind -> (label, urgent)
     "story": ("High-importance stories", False), "search": ("Saved-search matches", False), "discovery": ("New discoveries", False),
     "status": ("Claude API outages", True), "system": ("Hub problems (jobs, disk, budget)", True),

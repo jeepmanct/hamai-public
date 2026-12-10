@@ -9,9 +9,10 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from zoneinfo import ZoneInfo
 import iono
 
-NOW = datetime(2026, 11, 17, 20, 0, tzinfo=iono.TZ).timestamp()
+NOW = datetime(2026, 11, 17, 20, 0, tzinfo=ZoneInfo("America/New_York")).timestamp()
 
 
 def st(code, t, fof2=8.6, mufd=30.0):

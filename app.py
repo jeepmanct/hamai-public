@@ -373,7 +373,7 @@ def api_admin():
             "last_collect": int((con.execute("SELECT v FROM meta WHERE k='last_collect'").fetchone() or [0])[0]) or None,
             "digest_last_sent": sent.read_text().strip() if sent.exists() else None,
             "ntfy_topic": cfg.get("ntfy_topic"), "weekly": cfg.get("weekly"),
-            "digest_time": cfg.get("send_time"), "backup": _last_backup(), "bench_updated": _meta(con, "bench_updated"), "digest_to": cfg.get("recipients", []),
+            "digest_time": cfg.get("send_time"), "tz_label": __import__("region").TZ_LABEL, "backup": _last_backup(), "bench_updated": _meta(con, "bench_updated"), "digest_to": cfg.get("recipients", []),
         },
         "sources": srcs, "health": __import__("sourcehealth").build(con, now), "quality": quality, "feed_token": cfg.get("feed_token"),
     }
@@ -927,7 +927,7 @@ def api_jobs():
 def api_notifs():
     import notifier
     con = db.connect()
-    return {"settings": notifier.settings(con), "types": [{"kind": k, "label": v[0], "urgent": v[1]} for k, v in notifier.TYPES.items()],
+    return {"tz_label": __import__("region").TZ_LABEL, "settings": notifier.settings(con), "types": [{"kind": k, "label": v[0], "urgent": v[1]} for k, v in notifier.TYPES.items()],
             "queued": con.execute("SELECT count(*) FROM notif_queue").fetchone()[0], "stats": notifier.stats(con), "suggest": notifier.suggest(con),
             "has_topic": bool(tomllib.load(open(db.ROOT / "config.toml", "rb")).get("ntfy_topic"))}
 

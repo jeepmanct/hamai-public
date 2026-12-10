@@ -21,6 +21,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 import db
+import region
 
 UA = {"User-Agent": "hamai/0.1 (personal ham radio news reader)"}
 API = "https://prop.kc2g.com/api/stations.json"
@@ -31,7 +32,7 @@ ALSO = ["JR055", "RL052", "PQ052", "EA036"]   # Europe: Juliusruh, Chilton, Pruh
 FRESH_MIN = 120
 NVIS_BANDS = [("160m", 1.9), ("80m", 3.75), ("60m", 5.35), ("40m", 7.2), ("30m", 10.12)]
 DX_BANDS = [("40m", 7.2), ("30m", 10.12), ("20m", 14.2), ("17m", 18.1), ("15m", 21.2), ("12m", 24.9), ("10m", 28.4), ("6m", 50.1)]
-TZ = ZoneInfo("America/New_York")
+TZ = region.TZ
 SCHEMA = "CREATE TABLE IF NOT EXISTS iono (station TEXT NOT NULL, measured TEXT NOT NULL, fof2 REAL, mufd REAL, hmf2 REAL, cs REAL, PRIMARY KEY (station, measured));"
 
 

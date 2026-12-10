@@ -86,10 +86,9 @@ def tag(c):
 
 
 def weekend(contests, now=None):
-    """Contests running at some point between Friday 00:00 and Monday 06:00 US Eastern of this weekend (the coming one, Monday to
+    """Contests running at some point between Friday 00:00 and Monday 06:00 local time of this weekend (the coming one, Monday to
     Thursday), big ones and nearby QSO parties first."""
-    from zoneinfo import ZoneInfo
-    tz = ZoneInfo("America/New_York")
+    tz = region.TZ
     loc = (now or datetime.now(UTC)).astimezone(tz)
     fri = (loc - timedelta(days=loc.weekday() - 4)).replace(hour=0, minute=0, second=0, microsecond=0)
     mon = fri + timedelta(days=3, hours=6)
@@ -278,8 +277,7 @@ def weekend_push(now=None):
     if not big:
         print("onair: no major contests this weekend")
         return None
-    from zoneinfo import ZoneInfo
-    tz = ZoneInfo("America/New_York")
+    tz = region.TZ
     when = lambda c: datetime.fromisoformat(c["start"].replace("Z", "+00:00")).astimezone(tz).strftime("%a %-I:%M %p")
     msg = "; ".join(f"{c['name']} ({'on now' if c['live'] else when(c)})" for c in big[:6]) + (f"; and {len(d['weekend']) - len(big[:6])} smaller ones" if len(d["weekend"]) > len(big[:6]) else "")
     cfg = tomllib.load(open(db.ROOT / "config.toml", "rb"))

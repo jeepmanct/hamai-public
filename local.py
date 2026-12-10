@@ -3,7 +3,7 @@ Local feeds are the sources.json feeds marked "local": true.
 
   - CT ARES level: the "Current status: Level N – ..." line on https://ctares.org/ (page title).
   - NWS: https://api.weather.gov/alerts/active?zone=<nws_zone from config.toml> (free, no key).
-  - Nets: local_nets.json (America/New_York times,
+  - Nets: local_nets.json (times in the station's time zone,
     simple RRULEs: FREQ=WEEKLY;BYDAY=TU or FREQ=MONTHLY;BYDAY=2TH).
 A failed source leaves its part empty and adds a short note to "errors".
 """
@@ -12,7 +12,6 @@ import json
 import re
 import time
 from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
 
 import requests
 
@@ -23,7 +22,7 @@ UA = {"User-Agent": "hamai/0.1 (personal ham radio news reader)"}
 CTARES = "https://ctares.org/"
 NWS_ZONE = region.NWS_ZONE
 NWS = f"https://api.weather.gov/alerts/active?zone={NWS_ZONE}"
-TZ = ZoneInfo("America/New_York")
+TZ = region.TZ
 DAYS = {"MO": 0, "TU": 1, "WE": 2, "TH": 3, "FR": 4, "SA": 5, "SU": 6}
 
 
@@ -150,7 +149,7 @@ def repeater_status(repeaters, posts, now=None):
 
 def get(now=None):
     out = {"fetched": int(time.time()), "level": "", "level_src": CTARES, "alerts": [], "nets": [], "posts": [], "feeds": [], "repeaters": [], "errors": [],
-           "area": region.AREA, "ct": region.STATE == "CT", "zone": NWS_ZONE,
+           "area": region.AREA, "tz": region.TZ_NAME, "tz_label": region.TZ_LABEL, "ct": region.STATE == "CT", "zone": NWS_ZONE,
            "credit": ("CT ARES status from ctares.org, a" if region.STATE == "CT" else "A") + "lerts from the National Weather Service, nets from local_nets.json."}
     try:
         if region.STATE == "CT":

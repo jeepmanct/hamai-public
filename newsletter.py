@@ -11,12 +11,11 @@ import html
 import json
 import time
 from datetime import datetime
-from zoneinfo import ZoneInfo
 
 import db
 import region
 
-TZ = ZoneInfo("America/New_York")
+TZ = region.TZ
 
 
 def top_stories(con, now, n=10):
@@ -98,15 +97,15 @@ def _day(d):
 
 
 def email_sections(n):
-    """(text, html) for the Sunday email: on the air this weekend, new software, FCC, local news. Times are US Eastern."""
+    """(text, html) for the Sunday email: on the air this weekend, new software, FCC, local news. Times are in the station's time zone."""
     e = html.escape
     box = lambda title, rows: (f'<p style="background:#f2f4f7;border-radius:8px;padding:10px 12px;color:#344054"><b>{e(title)}</b><br>' + "<br>".join(rows) + "</p>") if rows else ""
     a = lambda url, t: f'<a href="{e(url)}" style="color:#1a1d23">{e(t)}</a>'
     txt, out = [], []
     rows_t, rows_h = [], []
     for c in n["contests"]:
-        rows_t.append(f"- {c['name']}: {_local(c['start'])} to {_local(c['end'])} ET{' (near you)' if c.get('near') else ''} {c['url']}")
-        rows_h.append(a(c["url"], c["name"]) + f' <span style="color:#667085;font-size:12px">{e(_local(c["start"]))} to {e(_local(c["end"]))} ET{" · near you" if c.get("near") else ""}</span>')
+        rows_t.append(f"- {c['name']}: {_local(c['start'])} to {_local(c['end'])} {region.TZ_LABEL}{' (near you)' if c.get('near') else ''} {c['url']}")
+        rows_h.append(a(c["url"], c["name"]) + f' <span style="color:#667085;font-size:12px">{e(_local(c["start"]))} to {e(_local(c["end"]))} {region.TZ_LABEL}{" · near you" if c.get("near") else ""}</span>')
     for x in n["dxpeditions"]:
         extra = (f" · beam {x['bearing']}°" if x.get("bearing") is not None else "") + (f" · open up to {x['best']} when this was sent" if x.get("live") and x.get("best") else "") \
             + ("" if x.get("live") else f" · starts {_day(x['start'])}")
