@@ -4556,6 +4556,84 @@
    "url": "https://www.icqpodcast.com/news?format=rss",
    "kind": "news",
    "max": 10
+  },
+  {
+   "name": "Ria's Ham Shack (N2RJ)",
+   "url": "https://n2rj.substack.com/feed",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "73 from G5DOC",
+   "url": "https://g5doc.substack.com/feed",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "VE7SAR The Communicator",
+   "url": "https://ve7sar.blogspot.com/feeds/posts/default",
+   "kind": "community",
+   "max": 5
+  },
+  {
+   "name": "HamStudy.org blog",
+   "url": "https://blog.hamstudy.org/feed/",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "Off Grid Ham",
+   "url": "https://offgridham.com/feed/",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "LARU (Luxembourg)",
+   "url": "https://laru.lu/feed/",
+   "kind": "community",
+   "max": 5
+  },
+  {
+   "name": "K0TFU",
+   "url": "https://www.k0tfu.org/feed.xml",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "K3JSJ",
+   "url": "https://k3jsj.net/feed",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "VE9KK the world of CW",
+   "url": "https://ve9kk.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "KB7Q VHF/UHF DXpeditions",
+   "url": "https://kb7qgrid.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "Amateur Radio News and Notes (N2EC)",
+   "url": "https://mvarc.substack.com/feed",
+   "kind": "news",
+   "max": 5
+  },
+  {
+   "name": "Meshtastic blog",
+   "url": "https://meshtastic.org/blog/rss.xml",
+   "kind": "blog",
+   "max": 5
+  },
+  {
+   "name": "ORARI (Indonesia)",
+   "url": "https://orari.or.id/feed/",
+   "kind": "community",
+   "max": 5
   }
  ],
  "hn_queries": [
