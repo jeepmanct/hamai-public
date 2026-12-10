@@ -1,0 +1,31 @@
+{
+ "_note": "Hand-editable. hosts = sites whose articles are usually hard- or metered-paywalled; sources = feed names whose links are Google News redirects (so the host is not visible).",
+ "hosts": [
+  "bloomberg.com",
+  "ft.com",
+  "wsj.com",
+  "nytimes.com",
+  "theinformation.com",
+  "economist.com",
+  "washingtonpost.com",
+  "businessinsider.com",
+  "technologyreview.com",
+  "wired.com",
+  "hbr.org",
+  "barrons.com",
+  "newyorker.com",
+  "theatlantic.com",
+  "seekingalpha.com",
+  "investors.com",
+  "marketwatch.com",
+  "theglobeandmail.com",
+  "seattletimes.com",
+  "scmp.com",
+  "reuters.com",
+  "fortune.com",
+  "forbes.com",
+  "semafor.com",
+  "nature.com"
+ ],
+ "sources": []
+}

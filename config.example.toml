@@ -1,0 +1,38 @@
+# HamAI settings. install.sh copies this to config.toml (git-ignored) and fills in the secrets.
+# SMTP settings for the email digest live in mail.conf + mail-password.txt (both git-ignored).
+# Your station. All optional: features that need a setting stay off without it.
+# owner_name = "N0CALL"          # your callsign
+# qth_lat = 41.71                # beam headings and distance are measured from here (default: ARRL HQ, Newington CT)
+# qth_lon = -72.73
+# home_state = "CT"              # two letters: nearby QSO parties and hamfests; CT also turns on the CT ARES level
+# area_name = "My County"
+# near_states = ["NY", "MA"]     # neighbouring states to count as nearby
+# local_words = ["my town"]      # stories mentioning these go in the local section of your email
+# nws_zone = "CTZ009"            # National Weather Service zone for alerts: https://www.weather.gov/gis/PublicZones
+# licensee_zips = ["06111"]      # watch the FCC daily files for new hams in these ZIP codes (needs home_state)
+# home_zips = ["06111"]          # highlighted in that list
+# websdr_url = ""                # your club's WebSDR, to be told when it is down
+# websdr_name = "WebSDR"
+
+recipients = []                  # email digest goes only here; leave empty until mail.conf is set up
+send_time = "07:30"              # US Eastern; sent once a day, retried for 3 hours
+top_n = 12
+public_url = ""                  # "Open the full hub" link in the email, e.g. your Tailscale URL
+monthly_budget_usd = 10          # Claude API spend guard: enrich.py falls back to keyword tags once this month's API spend reaches it
+ntfy_topic = "@NTFY_TOPIC@"      # subscribe to this topic in the ntfy app for alerts and warnings
+feed_token = "@FEED_TOKEN@"      # secret for /feed.xml?token=
+alert_min_importance = 5         # push when a new story scores this high (max 3 per run)
+alert_daily_max = 8              # at most this many story pushes per local day
+weekly = true                    # Sunday "week in ham radio" roundup email
+weekly_day = "Sun"
+
+# Public read-only share links (Sharing tab). Needs a Tailscale Funnel or reverse-proxy path to 127.0.0.1:8766.
+# share_url = "https://your-host.your-tailnet.ts.net:8443/hub"
+
+# Optional second disk for a nightly backup copy
+# offdisk_dir = "/mnt/data/backup/hamai"
+# offdisk_mount = "/mnt/data"
+
+# Self-maintenance: the nightly maintainer drafts a code fix for a recurring failure and tests it on a copy. false = it waits for you to tap Apply in the Self tab.
+# true = a ready fix that includes a regression test (<= 60 changed lines) is applied by itself, with automatic revert; at most one per 20 h, frozen 14 days after any rollback.
+maintainer_auto_apply = false

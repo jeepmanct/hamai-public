@@ -1,0 +1,201 @@
+{
+ "intro": "You don't need an engineering degree to enjoy amateur radio. You need a license, a little vocabulary, a basic radio and antenna, and a habit of getting on the air. This page walks a new ham through eight short weeks: what the hobby is, how the bands are laid out, your first radio and antenna, how signals travel, how to make and log contacts, the digital modes, and where to go next. Each week links to the news topics and glossary terms that go with it, so the rest of the hub starts to make sense as you go.",
+ "path": [
+  {
+   "week": 1,
+   "title": "What amateur radio is, and getting licensed",
+   "text": "Amateur (ham) radio is a licensed hobby that lets you transmit on dedicated bands across the radio spectrum, from long-wave HF signals that cross oceans to short-range VHF and UHF links in your town. Hams talk by voice, Morse code and digital modes, bounce signals off the ionosphere, contact satellites, build their own gear and provide emergency communications when other systems fail. Every country licenses its operators: in the US the FCC issues Technician, General and Amateur Extra licenses after a multiple-choice exam given by volunteer examiners; other countries use similar tiers. Your license comes with a call sign, which identifies you on the air and must be sent regularly. Start with the entry-level exam: the question pools are public, and most people pass after a few weeks of study.",
+   "try": "Look up call sign, license class and Part 97 in the glossary.",
+   "tryTab": "gloss",
+   "watch": [
+    "licensing",
+    "fcc",
+    "arrl"
+   ],
+   "terms": [
+    "Call sign",
+    "Amateur radio license",
+    "Volunteer examiner",
+    "Station identification"
+   ]
+  },
+  {
+   "week": 2,
+   "title": "Bands, frequencies and band plans",
+   "text": "Radio waves are described by frequency, or by wavelength, which is why hams talk about the 20-meter band or the 2-meter band. HF (3 to 30 MHz) covers the long-distance bands such as 80, 40, 20, 15 and 10 meters; VHF and UHF (2 meters, 70 centimeters) carry local voice, repeaters and satellites. Your license class sets which bands and how much power you may use. Inside each band, a band plan, agreed through national societies and the IARU, keeps CW, digital and phone (voice) activity in separate segments so people don't step on each other. Learn where your privileges are, keep a band chart near the radio, and always stay a few kilohertz inside the band edges.",
+   "try": "Open the Bands tab to see which HF bands are open today.",
+   "tryTab": "bands",
+   "watch": [
+    "20m",
+    "band-plan",
+    "hf"
+   ],
+   "terms": [
+    "HF",
+    "VHF",
+    "UHF",
+    "Band plan"
+   ]
+  },
+  {
+   "week": 3,
+   "title": "Your first radio: handhelds, repeaters and simplex",
+   "text": "Most new hams start with a handheld VHF/UHF radio (an HT) or a mobile rig. On simplex you talk radio-to-radio on one frequency, which works for a few miles. Repeaters extend that range: a repeater on a hill or tower listens on one frequency and retransmits on another, so you set a frequency offset and usually a CTCSS tone to open it. Programming software such as CHIRP saves a lot of button pressing. Listen first, then give your call sign to join a conversation, and check in to a local net, a scheduled on-air meeting, to get comfortable. Digital voice systems such as DMR, D-STAR and System Fusion add talkgroups and linking, but plain FM is the easiest place to begin.",
+   "try": "Ask the hub what a repeater offset and CTCSS tone are.",
+   "tryTab": "ask",
+   "watch": [
+    "repeater",
+    "dmr",
+    "vhf"
+   ],
+   "terms": [
+    "Repeater",
+    "Simplex",
+    "CTCSS tone",
+    "Offset"
+   ]
+  },
+  {
+   "week": 4,
+   "title": "Antennas, feedlines and SWR",
+   "text": "The antenna matters more than the radio. A simple half-wave dipole, two wires fed in the middle with coax, works well on HF; a vertical with radials or a ground plane is common for VHF and limited space; a Yagi beam adds gain in one direction. Antennas are cut for a frequency: when the antenna is resonant and matched to the 50-ohm feedline, the standing wave ratio (SWR) is low and most of your power is radiated. A high SWR means power is reflected back toward the radio. An antenna analyzer or a cheap NanoVNA shows SWR across a band so you can trim the wire. Baluns, chokes and good coax keep the feedline from radiating and picking up noise.",
+   "try": "Read the glossary entries on SWR, dipole and balun.",
+   "tryTab": "gloss",
+   "watch": [
+    "antennas",
+    "swr",
+    "dipole"
+   ],
+   "terms": [
+    "Dipole",
+    "Standing wave ratio (SWR)",
+    "Balun",
+    "Coaxial cable"
+   ]
+  },
+  {
+   "week": 5,
+   "title": "How signals travel: propagation and space weather",
+   "text": "HF signals travel far because the ionosphere, layers of charged gas high above the Earth, bends them back down, so a signal can skip thousands of kilometres. How well that works depends on the sun. A higher solar flux and more sunspots ionise the upper layers and open the higher bands such as 15 and 10 meters; geomagnetic storms, shown by a high K or A index, disturb the ionosphere and can wipe out HF while bringing aurora to VHF. As a rough rule the lower bands (80 and 40 meters) work best at night and the higher bands in daylight. Grey line, sporadic E and tropospheric ducting bring surprise openings, so check conditions before you sit down at the radio.",
+   "try": "Open the Bands tab for today's solar flux, K index and band forecast.",
+   "tryTab": "bands",
+   "watch": [
+    "propagation",
+    "solar",
+    "space-weather"
+   ],
+   "terms": [
+    "Ionosphere",
+    "Solar flux index",
+    "K index",
+    "Sporadic E"
+   ]
+  },
+  {
+   "week": 6,
+   "title": "Making contacts: QSOs, Q codes and logging",
+   "text": "A contact is called a QSO. On voice you call CQ with your call sign, or answer someone else's call, exchange a signal report (on CW and voice the RST system, such as 59), a name and location, and sign off. Q codes like QTH (location), QRM (interference) and QSL (I confirm) are shorthand that started with Morse and spread to voice. Use the phonetic alphabet so your call sign is understood. Keep a log of each contact with date, time in UTC, frequency, mode and report. Logging programs and services such as Logbook of the World, QRZ and eQSL confirm contacts electronically, which is what counts for awards like Worked All States and DXCC.",
+   "try": "Ask the hub how to make a first HF contact.",
+   "tryTab": "ask",
+   "watch": [
+    "qso",
+    "logging",
+    "lotw"
+   ],
+   "terms": [
+    "QSO",
+    "CQ",
+    "Q codes",
+    "QSL card"
+   ]
+  },
+  {
+   "week": 7,
+   "title": "Digital modes: FT8, packet, APRS and Winlink",
+   "text": "Computers have opened a big part of the hobby. With a sound-card interface between radio and PC, programs like WSJT-X run FT8 and FT4, weak-signal modes that make short, structured contacts even when signals are too faint to hear; the waterfall display shows dozens of stations at once. Keep the PC clock accurate, because FT8 runs in 15-second time slots. JS8Call adds free-form keyboard chat on top of the same idea. On VHF, packet radio and APRS send position reports and short messages, and Winlink carries email over radio, which emergency groups depend on. Most of these programs are free, and many run on a Raspberry Pi.",
+   "try": "Look up FT8, WSJT-X and APRS in the glossary.",
+   "tryTab": "gloss",
+   "watch": [
+    "ft8",
+    "wsjt-x",
+    "winlink"
+   ],
+   "terms": [
+    "FT8",
+    "WSJT-X",
+    "APRS",
+    "Winlink"
+   ]
+  },
+  {
+   "week": 8,
+   "title": "Going further: DX, contests, portable operating and emergency comms",
+   "text": "Once you're on the air, the hobby branches out. DXers chase rare countries (DXCC entities) and DXpeditions that travel to remote islands to put them on the air, often working huge pileups split across frequencies. Contesters try to work as many stations as possible in a weekend, exchanging short reports. Parks on the Air (POTA) and Summits on the Air (SOTA) take small portable stations outdoors, and Field Day each June combines portable operating with emergency practice. ARES and similar groups train to provide communications for served agencies during disasters. Join a local club: an experienced mentor, an Elmer, will shorten every one of these learning curves.",
+   "try": "Ask the hub what a DXpedition split pileup is and how to work one.",
+   "tryTab": "ask",
+   "watch": [
+    "dxpedition",
+    "contest",
+    "pota"
+   ],
+   "terms": [
+    "DXCC",
+    "DXpedition",
+    "Parks on the Air (POTA)",
+    "ARES"
+   ]
+  }
+ ],
+ "follow": [
+  {
+   "name": "ARRL News",
+   "why": "The US national society's official news: rules, licensing, contests, emergency activity.",
+   "tag": "arrl"
+  },
+  {
+   "name": "RSGB / GB2RS",
+   "why": "The UK society's weekly news script, with a strong European and propagation slant.",
+   "tag": "rsgb"
+  },
+  {
+   "name": "Amateur Radio Newsline",
+   "why": "A weekly news roundup covering the whole hobby, worldwide.",
+   "tag": "newsline"
+  },
+  {
+   "name": "DX-World",
+   "why": "The best single place for DXpedition announcements and on-air reports.",
+   "tag": "dxpedition"
+  },
+  {
+   "name": "KB6NU",
+   "why": "Plain-English study guides and a long-running, practical ham blog.",
+   "tag": "kb6nu"
+  },
+  {
+   "name": "QRPer",
+   "why": "Field reports on portable, low-power operating, POTA and SOTA gear.",
+   "tag": "qrp"
+  },
+  {
+   "name": "SolderSmoke",
+   "why": "Homebrew radio building, from simple receivers to full rigs.",
+   "tag": "homebrew"
+  },
+  {
+   "name": "RTL-SDR Blog",
+   "why": "Everything in software-defined radio, from cheap dongles to WebSDR.",
+   "tag": "sdr"
+  },
+  {
+   "name": "HamSCI",
+   "why": "Citizen science on propagation and space weather, run by hams and universities.",
+   "tag": "propagation"
+  },
+  {
+   "name": "Ham Radio Crash Course",
+   "why": "Friendly video explainers for new and returning hams.",
+   "tag": "ham-radio-crash-course"
+  }
+ ]
+}

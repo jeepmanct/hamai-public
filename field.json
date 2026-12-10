@@ -1,0 +1,474 @@
+[
+ {
+  "name": "ARRL",
+  "kind": "lab",
+  "blurb": "US national association for amateur radio: QST, licensing advocacy, contests, Logbook of the World.",
+  "sources": [
+   "ARRL News"
+  ],
+  "tags": [
+   "arrl"
+  ],
+  "orgs": [
+   "ARRL"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "RSGB",
+  "kind": "lab",
+  "blurb": "Radio Society of Great Britain: UK licensing advocacy, GB2RS news, RadCom.",
+  "sources": [
+   "RSGB News"
+  ],
+  "tags": [
+   "rsgb"
+  ],
+  "orgs": [
+   "RSGB"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "IARU",
+  "kind": "lab",
+  "blurb": "International Amateur Radio Union: represents hams at the ITU and coordinates band plans worldwide.",
+  "sources": [
+   "IARU",
+   "IARU Region 1"
+  ],
+  "tags": [
+   "iaru"
+  ],
+  "orgs": [
+   "IARU"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Radio Amateurs of Canada",
+  "kind": "lab",
+  "blurb": "Canada's national society for amateur radio.",
+  "sources": [
+   "Radio Amateurs of Canada"
+  ],
+  "tags": [
+   "rac"
+  ],
+  "orgs": [
+   "RAC"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "NZART",
+  "kind": "lab",
+  "blurb": "New Zealand Association of Radio Transmitters.",
+  "sources": [
+   "NZART"
+  ],
+  "tags": [
+   "nzart"
+  ],
+  "orgs": [
+   "NZART"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "DARC",
+  "kind": "lab",
+  "blurb": "Deutscher Amateur-Radio-Club, Germany's national society (posts in German).",
+  "sources": [
+   "DARC (Germany)"
+  ],
+  "tags": [
+   "darc"
+  ],
+  "orgs": [
+   "DARC"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "AMSAT",
+  "kind": "lab",
+  "blurb": "Builds and operates amateur radio satellites; publishes the weekly AMSAT News Service.",
+  "sources": [
+   "AMSAT"
+  ],
+  "tags": [
+   "amsat",
+   "satellites"
+  ],
+  "orgs": [
+   "AMSAT"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "HamSCI",
+  "kind": "lab",
+  "blurb": "Ham radio science citizen investigation: propagation and space-weather research with universities.",
+  "sources": [
+   "HamSCI"
+  ],
+  "tags": [
+   "hamsci",
+   "propagation"
+  ],
+  "orgs": [
+   "HamSCI"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Hamvention",
+  "kind": "lab",
+  "blurb": "The largest US hamfest, held each May in Xenia, Ohio.",
+  "sources": [
+   "Hamvention"
+  ],
+  "tags": [
+   "hamvention",
+   "hamfest"
+  ],
+  "orgs": [
+   "Hamvention"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Parks on the Air",
+  "kind": "lab",
+  "blurb": "Award programme for portable operating from parks worldwide.",
+  "sources": [],
+  "tags": [
+   "pota"
+  ],
+  "orgs": [
+   "POTA"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Summits on the Air",
+  "kind": "lab",
+  "blurb": "Award programme for portable operating from mountain summits.",
+  "sources": [
+   "SOTA Reflector"
+  ],
+  "tags": [
+   "sota"
+  ],
+  "orgs": [
+   "SOTA"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Icom",
+  "kind": "company",
+  "blurb": "Japanese maker of HF, VHF/UHF and SDR transceivers (IC-7300, IC-705, IC-9700).",
+  "sources": [],
+  "tags": [
+   "icom"
+  ],
+  "orgs": [
+   "Icom"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Yaesu",
+  "kind": "company",
+  "blurb": "Japanese maker of transceivers and handhelds, and the System Fusion (C4FM) digital voice system.",
+  "sources": [],
+  "tags": [
+   "yaesu",
+   "ysf"
+  ],
+  "orgs": [
+   "Yaesu"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Kenwood",
+  "kind": "company",
+  "blurb": "Japanese maker of HF and VHF/UHF transceivers and handhelds.",
+  "sources": [],
+  "tags": [
+   "kenwood"
+  ],
+  "orgs": [
+   "Kenwood"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Elecraft",
+  "kind": "company",
+  "blurb": "US maker of compact, high-performance transceivers and kits (KX2, KX3, K4, KH1).",
+  "sources": [],
+  "tags": [
+   "elecraft"
+  ],
+  "orgs": [
+   "Elecraft"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "FlexRadio",
+  "kind": "company",
+  "blurb": "US maker of networked software-defined radio transceivers.",
+  "sources": [],
+  "tags": [
+   "flexradio",
+   "sdr"
+  ],
+  "orgs": [
+   "FlexRadio"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "QRP Labs",
+  "kind": "company",
+  "blurb": "Low-cost transceiver and receiver kits (QMX, QDX) for low-power operating.",
+  "sources": [
+   "QRP Labs"
+  ],
+  "tags": [
+   "qrp-labs",
+   "qrp"
+  ],
+  "orgs": [
+   "QRP Labs"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "DX Engineering",
+  "kind": "company",
+  "blurb": "US dealer of antennas and station gear; publishes the OnAllBands blog.",
+  "sources": [
+   "OnAllBands (DX Engineering)"
+  ],
+  "tags": [
+   "dx-engineering"
+  ],
+  "orgs": [
+   "DX Engineering"
+  ],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "KB6NU (Dan Romanchik)",
+  "kind": "person",
+  "blurb": "Long-running ham blog and no-nonsense license study guides.",
+  "sources": [
+   "KB6NU"
+  ],
+  "tags": [
+   "kb6nu"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "K0NR (Bob Witte)",
+  "kind": "person",
+  "blurb": "VHF/UHF, SOTA and portable operating from Colorado.",
+  "sources": [
+   "K0NR"
+  ],
+  "tags": [
+   "k0nr"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "AE5X",
+  "kind": "person",
+  "blurb": "Blog on CW, QRP, kits and the wider hobby.",
+  "sources": [
+   "AE5X"
+  ],
+  "tags": [
+   "ae5x"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "SolderSmoke",
+  "kind": "person",
+  "blurb": "Homebrew radio blog and podcast.",
+  "sources": [
+   "SolderSmoke"
+  ],
+  "tags": [
+   "soldersmoke",
+   "homebrew"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "QRPer (Thomas Witherspoon)",
+  "kind": "person",
+  "blurb": "Field reports and reviews for portable, low-power operating.",
+  "sources": [
+   "QRPer"
+  ],
+  "tags": [
+   "qrper",
+   "qrp"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "SWLing Post",
+  "kind": "person",
+  "blurb": "Shortwave listening, receivers and radio culture.",
+  "sources": [
+   "SWLing Post"
+  ],
+  "tags": [
+   "swl",
+   "shortwave"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "RTL-SDR Blog",
+  "kind": "person",
+  "blurb": "Software-defined radio news, projects and hardware.",
+  "sources": [
+   "RTL-SDR Blog"
+  ],
+  "tags": [
+   "sdr",
+   "rtl-sdr"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Amateur Radio Newsline",
+  "kind": "person",
+  "blurb": "Weekly worldwide amateur radio news bulletin.",
+  "sources": [
+   "Amateur Radio Newsline"
+  ],
+  "tags": [
+   "newsline"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "DX-World",
+  "kind": "person",
+  "blurb": "DXpedition news and announcements.",
+  "sources": [
+   "DX-World"
+  ],
+  "tags": [
+   "dxpedition",
+   "dx"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "QSO Today (Eric Guth, 4Z1UG)",
+  "kind": "person",
+  "blurb": "Long-form interview podcast with hams of every kind.",
+  "sources": [
+   "QSO Today (podcast)"
+  ],
+  "tags": [
+   "qso-today"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Ham Radio Crash Course",
+  "kind": "person",
+  "blurb": "Video explainers and reviews for new and returning hams.",
+  "sources": [
+   "Ham Radio Crash Course (YouTube)"
+  ],
+  "tags": [
+   "ham-radio-crash-course"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "Tech Minds",
+  "kind": "person",
+  "blurb": "Videos on SDR, digital modes and radio projects.",
+  "sources": [
+   "Tech Minds (YouTube)"
+  ],
+  "tags": [
+   "tech-minds",
+   "sdr"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ },
+ {
+  "name": "KM4ACK",
+  "kind": "person",
+  "blurb": "Raspberry Pi ham software (Build-a-Pi) and emcomm digital setups.",
+  "sources": [
+   "KM4ACK (YouTube)"
+  ],
+  "tags": [
+   "km4ack",
+   "winlink"
+  ],
+  "orgs": [],
+  "catalog": [],
+  "repos": []
+ }
+]

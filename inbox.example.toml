@@ -1,0 +1,11 @@
+# Copy to inbox.toml, then put the mailbox's app password in inbox-password.txt (both are git-ignored).
+# Use a mailbox set aside for newsletters.
+imap_host = "imap.mail.me.com"
+username = "your-newsletter-mailbox@example.com"
+folder = "INBOX"
+
+[[newsletter]]
+from = "sender@example.org"          # exact From address of the newsletter
+name = "Example DX Letter"           # shown as the source
+url = "https://example.org/archive"  # the newsletter's public web page; stories link here
+kind = "news"                        # news, lab, blog, research or community

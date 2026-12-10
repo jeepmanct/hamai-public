@@ -1,0 +1,34 @@
+*/30 * * * * cd @DIR@ && nice -n 10 python3 jobrun.py collect 1800 collector.py >> /tmp/hamai-collect.log 2>&1 && nice -n 10 python3 jobrun.py enrich 1800 enrich.py >> /tmp/hamai-collect.log 2>&1
+*/10 * * * * cd @DIR@ && python3 jobrun.py digest 600 digest.py --if-due >> /tmp/hamai-digest.log 2>&1
+* * * * * @DIR@/run-server.sh
+20 */3 * * * cd @DIR@ && nice -n 10 python3 jobrun.py dedupe 10800 dedupe.py >> /tmp/hamai-collect.log 2>&1
+5,35 * * * * cd @DIR@ && python3 jobrun.py watch 1800 watch.py >> /tmp/hamai-watch.log 2>&1
+15 3 * * * cd @DIR@ && python3 jobrun.py backup 86400 backup.py >> /tmp/hamai-backup.log 2>&1
+45 5 * * 1 cd @DIR@ && python3 jobrun.py tune 604800 tune_sources.py >> /tmp/hamai-tune.log 2>&1
+50 4,10,16,22 * * * cd @DIR@ && nice -n 10 python3 jobrun.py discover 21600 discover.py >> /tmp/hamai-discover.log 2>&1
+20,50 * * * * cd @DIR@ && python3 jobrun.py searchalerts 1800 searchalerts.py >> /tmp/hamai-searchalerts.log 2>&1
+0 6 * * * cd @DIR@ && nice -n 10 python3 jobrun.py briefing 86400 briefing.py >> /tmp/hamai-briefing.log 2>&1
+*/5 * * * * cd @DIR@ && python3 jobrun.py status 300 status.py >> /tmp/hamai-status.log 2>&1
+0 4 * * 0 cd @DIR@ && python3 jobrun.py maint 604800 maint.py >> /tmp/hamai-maint.log 2>&1
+0 8 * * 0 cd @DIR@ && python3 jobrun.py discover-report 604800 discover.py --report >> /tmp/hamai-discover.log 2>&1
+40 */3 * * * cd @DIR@ && nice -n 10 python3 jobrun.py threads 10800 threads.py >> /tmp/hamai-collect.log 2>&1
+5 * * * * cd @DIR@ && python3 jobrun.py notifier 3600 notifier.py --flush >> /tmp/hamai-notifier.log 2>&1
+50 3 * * * cd @DIR@ && python3 jobrun.py selftest 86400 selftest.py >> /tmp/hamai-selftest.log 2>&1
+30 18 * * * cd @DIR@ && python3 jobrun.py later 86400 later_digest.py >> /tmp/hamai-later.log 2>&1
+30 7 * * * cd @DIR@ && nice -n 10 python3 jobrun.py discover-triage 86400 triage.py >> /tmp/hamai-discover.log 2>&1
+20 3 * * * cd @DIR@ && nice -n 10 python3 jobrun.py maintainer 86400 maintainer.py --nightly >> /tmp/hamai-maintainer.log 2>&1
+15 5 * * 0 cd @DIR@ && nice -n 10 python3 jobrun.py costcheck 604800 costcheck.py >> /tmp/hamai-costcheck.log 2>&1
+4,14,24,34,44,54 * * * * cd @DIR@ && python3 jobrun.py radioalerts 600 radioalerts.py >> /tmp/hamai-radioalerts.log 2>&1
+17 * * * * cd @DIR@ && python3 jobrun.py mailnews 3600 mailnews.py >> /tmp/hamai-mailnews.log 2>&1
+10,30,50 * * * * cd @DIR@ && python3 jobrun.py reminders 1200 reminders.py >> /tmp/hamai-reminders.log 2>&1
+40 6 * * * cd @DIR@ && python3 jobrun.py fcc 86400 fcc.py >> /tmp/hamai-fcc.log 2>&1
+15 9 * * 0 cd @DIR@ && python3 jobrun.py missed 604800 missed.py >> /tmp/hamai-missed.log 2>&1
+*/15 * * * * cd @DIR@ && python3 jobrun.py iono 900 iono.py >> /tmp/hamai-iono.log 2>&1
+12,42 * * * * cd @DIR@ && python3 jobrun.py software 1800 software.py >> /tmp/hamai-software.log 2>&1
+0 8 * * 5 cd @DIR@ && python3 jobrun.py contest-weekend 604800 onair.py --weekend >> /tmp/hamai-onair.log 2>&1
+25,55 * * * * cd @DIR@ && python3 jobrun.py tracked 1800 tracked.py >> /tmp/hamai-tracked.log 2>&1
+30 6 * * 1 cd @DIR@ && python3 jobrun.py topics 604800 topics.py >> /tmp/hamai-topics.log 2>&1
+10 7 * * * cd @DIR@ && python3 jobrun.py licensees 86400 licensees.py >> /tmp/hamai-licensees.log 2>&1
+45 7 1 * * cd @DIR@ && python3 jobrun.py checkup 2678400 checkup.py >> /tmp/hamai-checkup.log 2>&1
+40 2,10,18 * * * cd @DIR@ && nice -n 10 python3 jobrun.py deepscan 28800 deepscan.py >> /tmp/hamai-deepscan.log 2>&1
+20 8 * * 0 cd @DIR@ && python3 deepscan.py --summary --days 7 >> /tmp/hamai-deepscan.log 2>&1

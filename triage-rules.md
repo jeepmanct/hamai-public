@@ -1,0 +1,3 @@
+- Keep sources that publish original amateur radio content on a regular schedule: national societies, clubs, DX and contest groups, operators' blogs, podcasts and YouTube channels, and release feeds of ham software that is actively used. (Owner wants lots of sources.)
+- Be strict with GitHub release feeds: dismiss personal experiments, forks and thin wrappers unless the project is widely used by hams (many stars, regular releases) or does something new.
+- Dismiss general electronics, consumer tech, CB/GMRS-only and broadcast-only feeds unless most of their posts are clearly about amateur radio.

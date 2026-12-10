@@ -1,0 +1,4495 @@
+{
+ "feeds": [
+  {
+   "name": "ARRL News",
+   "url": "https://www.arrl.org/news/rss",
+   "kind": "lab",
+   "max": 20
+  },
+  {
+   "name": "RSGB News",
+   "url": "https://rsgb.org/main/feed/",
+   "kind": "lab",
+   "max": 15
+  },
+  {
+   "name": "IARU",
+   "url": "https://www.iaru.org/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "IARU Region 1",
+   "url": "https://www.iaru-r1.org/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "Radio Amateurs of Canada",
+   "url": "https://www.rac.ca/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "NZART",
+   "url": "https://www.nzart.org.nz/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "DARC (Germany)",
+   "url": "https://www.darc.de/home/rss.xml",
+   "kind": "lab",
+   "max": 10,
+   "optional": true
+  },
+  {
+   "name": "AMSAT",
+   "url": "https://www.amsat.org/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "HamSCI",
+   "url": "https://hamsci.org/rss.xml",
+   "kind": "research",
+   "max": 10
+  },
+  {
+   "name": "Hamvention",
+   "url": "https://hamvention.org/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "Amateur Radio Newsline",
+   "url": "https://www.arnewsline.org/news?format=rss",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "DX-World",
+   "url": "https://www.dx-world.net/feed/",
+   "kind": "news",
+   "max": 20
+  },
+  {
+   "name": "WA7BNM Contest Calendar",
+   "url": "https://www.contestcalendar.com/calendar.rss",
+   "kind": "news",
+   "max": 15
+  },
+  {
+   "name": "Google News: amateur radio",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22amateur+radio%22+OR+%22ham+radio%22",
+   "kind": "news",
+   "max": 20,
+   "ai_only": true
+  },
+  {
+   "name": "Google News: FCC amateur radio",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=FCC+%22amateur+radio%22",
+   "kind": "news",
+   "max": 10,
+   "ai_only": true,
+   "topic": "policy"
+  },
+  {
+   "name": "QRZ Forums",
+   "url": "https://forums.qrz.com/index.php?forums/-/index.rss",
+   "kind": "community",
+   "max": 15
+  },
+  {
+   "name": "SOTA Reflector",
+   "url": "https://reflector.sota.org.uk/latest.rss",
+   "kind": "community",
+   "max": 15
+  },
+  {
+   "name": "Hackaday Radio Hacks",
+   "url": "https://hackaday.com/category/radio-hacks/feed/",
+   "kind": "blog",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "Hackaday ham radio",
+   "url": "https://hackaday.com/tag/ham-radio/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "RTL-SDR Blog",
+   "url": "https://www.rtl-sdr.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "SWLing Post",
+   "url": "https://swling.com/blog/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "QRPer",
+   "url": "https://qrper.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "OnAllBands (DX Engineering)",
+   "url": "https://www.onallbands.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "KB6NU",
+   "url": "https://www.kb6nu.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "K0NR",
+   "url": "https://www.k0nr.com/wordpress/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "AE5X",
+   "url": "https://ae5x.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "SolderSmoke",
+   "url": "https://soldersmoke.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "QRP Labs",
+   "url": "https://qrp-labs.com/?format=feed&type=rss",
+   "kind": "lab",
+   "max": 10,
+   "optional": true
+  },
+  {
+   "name": "QSO Today (podcast)",
+   "url": "https://www.qsotoday.com/podcasts/feed",
+   "kind": "podcast",
+   "max": 8
+  },
+  {
+   "name": "Ham Radio Crash Course (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiVRd1ydpJCKLFtNvPUpisg",
+   "kind": "video",
+   "max": 8,
+   "optional": true
+  },
+  {
+   "name": "Tech Minds (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9a8Z6Sp6eb2s3O79pX5Zvg",
+   "kind": "video",
+   "max": 8,
+   "optional": true
+  },
+  {
+   "name": "KM4ACK (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkft2YfbwhZo2vK8jY1vAbg",
+   "kind": "video",
+   "max": 8,
+   "optional": true
+  },
+  {
+   "name": "OpenWebRX releases",
+   "url": "https://github.com/jketterl/openwebrx/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Pat Winlink releases",
+   "url": "https://github.com/la5nta/pat/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Hamlib releases",
+   "url": "https://github.com/Hamlib/Hamlib/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Direwolf releases",
+   "url": "https://github.com/wb2osz/direwolf/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SDR++ releases",
+   "url": "https://github.com/AlexandreRouma/SDRPlusPlus/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "JS8Call releases",
+   "url": "https://github.com/js8call/js8call/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "fldigi releases",
+   "url": "https://github.com/w1hkj/fldigi/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "VERON (Netherlands)",
+   "url": "https://veron.nl/feed/",
+   "kind": "lab",
+   "max": 6
+  },
+  {
+   "name": "TAPR",
+   "url": "https://tapr.org/feed/",
+   "kind": "research",
+   "max": 10
+  },
+  {
+   "name": "ARDC",
+   "url": "https://www.ardc.net/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "M17 Project",
+   "url": "https://m17project.org/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "FreeDV",
+   "url": "https://freedv.org/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "AMSAT-UK",
+   "url": "https://amsat-uk.org/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "AMSAT-DL",
+   "url": "https://amsat-dl.org/en/feed/",
+   "kind": "lab",
+   "max": 6,
+   "site": "https://amsat-dl.org/en/"
+  },
+  {
+   "name": "WWFF",
+   "url": "https://wwff.co/feed/",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "AmateurRadio.com",
+   "url": "https://www.amateurradio.com/feed/",
+   "kind": "news",
+   "max": 15
+  },
+  {
+   "name": "OH8STN Off-Grid Ham",
+   "url": "https://oh8stn.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "M0PZT blog",
+   "url": "https://www.m0pzt.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "KE9V",
+   "url": "https://ke9v.net/feed.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "W2LJ QRP blog",
+   "url": "https://w2lj.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "FlexRadio",
+   "url": "https://www.flexradio.com/feed",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "Hackaday SDR",
+   "url": "https://hackaday.com/tag/sdr/feed/",
+   "kind": "blog",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "Hackaday antennas",
+   "url": "https://hackaday.com/tag/antenna/feed/",
+   "kind": "blog",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "Google News: ham radio emergency",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22ham+radio%22+emergency+OR+ARES",
+   "kind": "news",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "Google News: Parks on the Air",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22Parks+on+the+Air%22",
+   "kind": "news",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "Google News: amateur radio UK",
+   "url": "https://news.google.com/rss/search?hl=en-GB&gl=GB&ceid=GB:en&q=%22amateur+radio%22+OR+RSGB",
+   "kind": "news",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "Dave Casler KE0OG (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaBtYooQdmNzq63eID8RaLQ",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "w2aew (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiqd3GLTluk2s_IBt7p_LjA",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "Off-Grid Ham Radio OH8STN (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3xxr5EeFDtxnuHTWsDu2rA",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "Ham Radio DX (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo_jX41l6nYfnrQuk0qsZFw",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "The Tech Prepper (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqO2enRDIhg1PXahSxpoVHw",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "TheSmokinApe Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdJlIoWR3mf7apfB1dXS97A",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "HamRadioConcepts (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuawHU2iYR_0tpYAIDyIH4Q",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "SignalsEverywhere (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGvakD8eB8Asnz8ETmQBlVw",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "QLog releases",
+   "url": "https://github.com/foldynl/QLog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Wavelog releases",
+   "url": "https://github.com/wavelog/wavelog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Cloudlog releases",
+   "url": "https://github.com/magicbug/Cloudlog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SDRangel releases",
+   "url": "https://github.com/f4exb/sdrangel/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rtl_433 releases",
+   "url": "https://github.com/merbanan/rtl_433/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SatDump releases",
+   "url": "https://github.com/SatDump/SatDump/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Meshtastic firmware releases",
+   "url": "https://github.com/meshtastic/firmware/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OpenRTX releases",
+   "url": "https://github.com/OpenRTX/OpenRTX/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "APRSdroid releases",
+   "url": "https://github.com/ge0rg/aprsdroid/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Xastir releases",
+   "url": "https://github.com/Xastir/Xastir/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OpenWebRX+ releases",
+   "url": "https://github.com/luarvique/openwebrx/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Quisk releases",
+   "url": "https://github.com/jimahlstrom/quisk/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ARISS",
+   "url": "https://www.ariss.org/1/feed",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "MeshCore releases",
+   "url": "https://github.com/meshcore-dev/MeshCore/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "AREDN releases",
+   "url": "https://github.com/aredn/aredn/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "JS8Call-improved releases",
+   "url": "https://github.com/JS8Call-improved/JS8Call-improved/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "piHPSDR releases",
+   "url": "https://github.com/dl1ycf/pihpsdr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Thetis releases",
+   "url": "https://github.com/ramdor/Thetis/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "deskHPSDR releases",
+   "url": "https://github.com/dl1bz/deskhpsdr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "KB9VBR Antennas (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCC2RJ3tINAiKEH9X_ijo1Yg",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "AmateurLogic.TV (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_1S1TU_F6RKNtYxTlhAm2A",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "DX Engineering (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4V4B_mr1mYF5ycGQe_4Ytw",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "Parks On The Air (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqKZFcjrCw9zY51CfkQc_FA",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "ARRL (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzn9oVj62EFaJHjQcohwbmg",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "Ham Radio Workbench (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1b1PSgq74usis_yhw3dEzw",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "Thomas K4SWL (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHntBZOSZ-QPJfMyn_M8QEw",
+   "kind": "video",
+   "max": 6
+  },
+  {
+   "name": "The Ham Radio Guy",
+   "url": "https://feed.podbean.com/thehamradioguy/feed.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "ICQ Podcast",
+   "url": "https://icqpodcast.libsyn.com/rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio All Portable Discussion Zone",
+   "url": "https://anchor.fm/s/4f6d1010/podcast/rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Everyday Ham Podcast",
+   "url": "https://rss.buzzsprout.com/2438895.rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "ARRL On the Air (podcast)",
+   "url": "https://feeds.blubrry.com/feeds/arrlontheair.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Amateur Radio Roundtable",
+   "url": "https://feed.podbean.com/arroundtable/feed.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Amateur Radio News and Notes Podcast",
+   "url": "https://api.substack.com/feed/podcast/2756171.rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "ARRL Audio News (podcast)",
+   "url": "https://feeds.blubrry.com/feeds/arrlaudionews.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "VK6ARN Amateur Radio News - NewsWest",
+   "url": "https://wmrct5.podcaster.de/newswest.rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "QSO Today Podcast - Interviews with the leaders in amateur r",
+   "url": "https://rss.libsyn.com/shows/56208/destinations/209367.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "This Week in Amateur Radio",
+   "url": "http://feeds.feedburner.com/ThisWeekInAmateurRadio",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio 2.0",
+   "url": "https://www.spreaker.com/show/2042782/episodes/feed",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Brew and Activate",
+   "url": "https://media.rss.com/brew-and-activate/feed.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "WIA News (podcast)",
+   "url": "https://www.wia-files.com/podcast/wianews.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "The VHF DX Podcast",
+   "url": "https://anchor.fm/s/62b1bb58/podcast/rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "DX Central’s From the Static Podcast",
+   "url": "https://fromthestatic.net/feed.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "The CW Corner",
+   "url": "https://anchor.fm/s/10d2046e0/podcast/rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "The 599 Signal Report",
+   "url": "https://anchor.fm/s/108d37580/podcast/rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "GB2RS RSGB news (podcast)",
+   "url": "https://feed.podbean.com/gb2rs/feed.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Houston AMSAT Net Podcast",
+   "url": "https://www.amsatnet.com/podcast.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "CubicSDR releases",
+   "url": "https://github.com/cjcliffe/CubicSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Look4Sat releases",
+   "url": "https://github.com/rt-bishop/Look4Sat/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "gpredict releases",
+   "url": "https://github.com/csete/gpredict/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "svxlink releases",
+   "url": "https://github.com/sm0svx/svxlink/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "qdmr releases",
+   "url": "https://github.com/hmatuschek/qdmr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "AetherSDR releases",
+   "url": "https://github.com/aethersdr/AetherSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "FreeDATA releases",
+   "url": "https://github.com/DJ2LS/FreeDATA/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "not1mm releases",
+   "url": "https://github.com/mbridak/not1mm/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "klog releases",
+   "url": "https://github.com/ea4k/klog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ASL3 releases",
+   "url": "https://github.com/AllStarLink/ASL3/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ground-station releases",
+   "url": "https://github.com/sgoudelis/ground-station/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rtl-sdr releases",
+   "url": "https://github.com/osmocom/rtl-sdr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Mastodon #hamradio",
+   "url": "https://mastodon.hams.social/tags/hamradio.rss",
+   "kind": "community",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "Mastodon #pota",
+   "url": "https://mastodon.hams.social/tags/pota.rss",
+   "kind": "community",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "Mastodon #sota",
+   "url": "https://mastodon.hams.social/tags/sota.rss",
+   "kind": "community",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "Mastodon #qrp",
+   "url": "https://mastodon.hams.social/tags/qrp.rss",
+   "kind": "community",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "Amateur Radio Weekly",
+   "url": "http://hamweekly.com/rss/issues.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "OK1VLS µArt.cz",
+   "url": "https://uart.cz/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Outside the Box",
+   "url": "https://hamradiooutsidethebox.ca/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Amateur Radio Daily | Daily news from the world of Ham Radio",
+   "url": "https://daily.hamweekly.com/atom.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "EtherHam",
+   "url": "https://etherham.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VK3FS Mount Martha - Amateur Radio on the Morninton Peninsul",
+   "url": "https://3fs.net.au/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Föreningen Alexander – Grimeton Veteranradios Vänner",
+   "url": "https://alexander.n.se/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VK2TPM marxy",
+   "url": "https://blog.marxy.org/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "HamRadio.my - Amateur Radio, Tech Insights and Reviews",
+   "url": "https://hamradio.my/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Winlink news",
+   "url": "https://winlink.org/rss.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Open Research Institute",
+   "url": "https://www.openresearch.institute/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "APRS Connect",
+   "url": "https://aprsconnect.com/blog/rss.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Q5 Worldwide (W1DED)",
+   "url": "https://q5hamradio.substack.com/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "EA5IYL (Spanish)",
+   "url": "https://ea5iyl.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "G-QRP Club (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClhe-ybLZzpnJh80VmFuS-A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio QRP - K0KLB (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2oVDAh73wg3UCMB3taMv6A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "DitWit Portable Radio (KA5TXN) (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEhF0JLsomQOVbzRE7ZMK7g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Paul \"The Southern Ham\" (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFJUl1KI2eO9JtASAx5XdcQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Perambulating POTA (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXH0MAPJYAmKEo-cky8wFRA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Tailgate POTA (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMzQ-C1TlF5buZMSqeU9Hog",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Every POTA Day is a Great Day! Randy, N5ilq (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqV1xyeilt44Il6q5MkGXuw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "n0nv (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQHmCotU3FpOxyzyuyZNQZw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "OE5JFE (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC17JjuPzdF4Kyz8VkL0gM_A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "ZL2NEB (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLLSJ_KzZuWn9v52NOVD8Qg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Greyline DX Flagpole Antennas (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxf3tdF7GACxjUkOBO-NL_A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Mark the Ham Florida Man (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNnStM1XWJHHmYYUXnVVlVg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Spokane DX Association (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMF5QzqCJ65iJupGW64Dlwg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "F2DX Patrick (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmgE9hZDBegksU_bcVvIh2A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "The DX Mentor (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQEZlkpHDW0_aPhZvkmlt-g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Madison DX Club (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbOR4kFlf2JgMuGVx5pKNYg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "OH7O (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeMyfdC9xx_53XQoKc-EUyQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio Operator AA2SD POTA & VHF Contest Rover (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChUWWVjrXjccjN_-HVmWhpA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio Online (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTWRwnp9-YD3cH76WIFOf7Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "N4HNH Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDleMElL0gbdi2x3seJb5VA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "MØYKS - Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSvu4X-LRwpyJq72wvIlYUw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "POTA-Palooza with W1SDH (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT5GE_mcojEUuxdafcO2NZg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "app_rpt releases",
+   "url": "https://github.com/AllStarLink/app_rpt/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "GA Parks and Propagation (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZIf1V7VeLmX2X-H88C8qCg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "KA7APR Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCg1jAIQPhwJnKYJFwwvUO6Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "DMRHub releases",
+   "url": "https://github.com/USA-RedDragon/DMRHub/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "PyFT8 releases",
+   "url": "https://github.com/G1OJS/PyFT8/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Mastodon #dxpedition (mastodon.hams.social)",
+   "url": "https://mastodon.hams.social/tags/dxpedition.rss",
+   "kind": "community",
+   "max": 15,
+   "ai_only": true
+  },
+  {
+   "name": "International Amateur Radio Union (IARU) | Region 3",
+   "url": "https://www.iaru-r3.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Radioamatoer paa VHF, UHF og SHF. VUSHF-udvalget",
+   "url": "https://vushf.dk/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Naslovnica - Hrvatski Radioamaterski Savez",
+   "url": "https://www.hamradio.hr/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "RadioLib releases",
+   "url": "https://github.com/jgromes/RadioLib/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "LA3ZA Radio and Electronics",
+   "url": "https://la3za.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "LoRa_APRS_iGate releases",
+   "url": "https://github.com/richonguzman/LoRa_APRS_iGate/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "LoRa_APRS_Tracker releases",
+   "url": "https://github.com/richonguzman/LoRa_APRS_Tracker/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "aprsc releases",
+   "url": "https://github.com/hessu/aprsc/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Decodium-4.0-Core-Shannon releases",
+   "url": "https://github.com/iu8lmc/Decodium-4.0-Core-Shannon/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "WB3GCK QRP Amateur Radio – Little radios, big fun!",
+   "url": "https://wb3gck.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "HAM Radio Apps — your radio on Mac, iPad and iPhone",
+   "url": "https://ham-radio-apps.com/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Sofas on the Air",
+   "url": "https://anchor.fm/s/1061a1308/podcast/rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "SolderSmoke -- Homebrew Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC20TcdWSSFliMhg3k2A1a5w",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Red Summit RF (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHriEQX4EK2b0QS7EgSvjmg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Pete Juliano (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4_ft4-oTdCMlWlL4XXHScg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Rick's Ham Shack (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJsgF1w4X7nF6lgob16K2qA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "ZS6SI Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUmczu4FTRm0LHwAtcFSuKQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "All ABT Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCegORjnsLVIq0olY79Ur4RA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "K2CJB Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDQC6quz4FkktOi60n5iY8A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "KN4YZY (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZwbfSM8ofawYGLTUQIctLQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "ModernHam (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOe0_RzGUDm73XNtRozPfMw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "W 0 Jake Loves Radio (W0JLR) (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV_biQT9iUQqGhEGm4M12lg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Russo Antenna Systems (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAFgNRZ7JBDvIuU1c2zLWEw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Signal Trek (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmAlo3ecyHkfE_a08JKMlIw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "rtlamr releases",
+   "url": "https://github.com/bemasher/rtlamr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "AIS-catcher-for-Android releases",
+   "url": "https://github.com/jvde-github/AIS-catcher-for-Android/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "acarsdec releases",
+   "url": "https://github.com/f00b4r0/acarsdec/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "EI7GL....A diary of amateur radio activity",
+   "url": "https://ei7gl.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "KA7OEI's blog",
+   "url": "https://ka7oei.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "PE4BAS Amateur Radio Weblog",
+   "url": "https://pe4bas.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "KK4DAS - Amateur Radio Explorations - ham radio blog",
+   "url": "https://kk4das.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "PA1EJO – Hamradio and Astronomy blog",
+   "url": "https://pa1ejo.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "larsthunberg.se – Lars Thunberg – Sollentuna Norrviken Viby",
+   "url": "https://www.larsthunberg.se/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "AC7WH: Backyard Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-2EenkkikgVCTpHnUnl16g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio Engineering: GM8JBJ (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6Ir9NLuHpPTgSLpyIuXNKQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "ARRL - Home",
+   "url": "https://www.arrl.org/arrl.rss",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Metro Atlanta Ham Radio! (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4bYWiaKL-xMzfiIcf88xxw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Executable Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm5AIRWB9XiXKuIASMrmEVw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Mike-M0MSN (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-7plf6sglHI-GyutWc2vzQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "W1FRDRadio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK-UO1oLLrOtVoJOsLwUD8Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Anderson Radio Club (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCswcWF8rnlO_Fz1kDLbkxMw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "NO BARS RADIO (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBxCXE_qXxLCE2WwHZ4ob6g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "LY2H Ham Radio Van (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1AfHJG0IAVEkgnQDjEnVJg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Tim - K5OHY (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIC-2zaArxsTio30uCLK5nA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "TheNVISCorner (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDQLZmQIFLKvZGiv-Ez_2A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "hunterlog releases",
+   "url": "https://github.com/cwhelchel/hunterlog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Desde mi shack",
+   "url": "https://anchor.fm/s/a5e8828/podcast/rss",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Net de la tecnología",
+   "url": "https://feeds.ivoox.com/feed_fg_f1142279_filtro_1.xml",
+   "kind": "podcast",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio Village (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrW8GmvE5g4hyc8N4165ilg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "WA4BRX (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEQx6Yjatm_p6DqHLDzXC4A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Tony Breathnach, EI5EM (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCU7oWcOSUnwipe91SHnMLMA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "ARISS | Amateur Radio on the International Space Station",
+   "url": "https://ariss-usa.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Dixie Amateur Radio Club (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZu1Gfd6Z4k48JFU_uiRmXg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "NCARC (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtv6spmBf6UNCZhJRsbIo1g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "The QRP Delta (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzaW35UUPnXMzF_vSFQnI1A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Unión de Radioaficionados Españoles (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWuvis9NsT129s7VuY2RnMg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Sergio Radioaficion (XQ2CG) (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCG6l_HOK9PO7MBuymV99_Ww",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Bevan Daniel (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNqFJ_J9L4HLiRqVHCEHJjg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Radio Aficionado (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK0GKP9o7gUM7U8VQ8lYotA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "RadioaficionCR (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCn3ohcKx89IyRXzyWlIyKTA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Espacio de César Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRyZrDAMJIojl5gE_6fyj5Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Radioaficion para todos (por CD3PFL) (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWQuGBlYJb04k_lpjwS3PRQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "EA4FPW mi canal para Radioaficionados 2 (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuWGj9t4jXsSVrY0liAykUA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "HAM RADIO German Funkamateur DL4SO (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb0Lh3Tt43P6wkP_hcM-auw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "4F1EBD AMATEUR RADIO (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvOs0gBV7_QDLz4lHtjc8pQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Smarter with VE6LK (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCu5-ftVCqXXsOeqVoD4BCXg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "F4IZC - Radioamateur & Maker (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4nKEkbq1bf11s4WhJDw0jA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Amateur Radio VK3YE (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPhfct0hwCpv_q6_BVSFsRA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Radio Society of Great Britain (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCp6pw3esqmVaFkpdZvFbj1g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "web-logbook releases",
+   "url": "https://github.com/vsimakhin/web-logbook/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoapyUHD releases",
+   "url": "https://github.com/pothosware/SoapyUHD/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "G0KYA's Amateur Radio Blog",
+   "url": "https://g0kya.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Amateurfunkwelt - DM5HF",
+   "url": "https://dm5hf-chris.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "oh2fxd – Radioactive Contamination – Proceed With Caution!",
+   "url": "https://oh2fxd.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Radio Amateurs of Canada (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDLLyrpUUSPugPU4h3Jf5Qw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "main@ardc.groups.io | Home",
+   "url": "https://ardc.groups.io/g/main/rss",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "QRP ARCI Homepage - QRP ARCI",
+   "url": "https://qrparci.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "AREG | Amateur Radio Experimenters Group",
+   "url": "https://www.areg.org.au/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Yaesu USA: Podcast",
+   "url": "https://feed.podbean.com/yaesuusa/feed.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Foundations of Amateur Radio",
+   "url": "http://podcasts.itmaze.com.au/foundations/feed.xml",
+   "kind": "podcast",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Simplified (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVDmSd3QEjjyvTL5XHos9jg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "The European Ham Radio Show (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCskpdbqmEbwm37CS_JVzt6A",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "KE2YK",
+   "url": "https://ke2yk.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Pattern and Match",
+   "url": "https://ve3vn.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Słomkowski's technical musings",
+   "url": "https://slomkowski.eu/feed.atom.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Everyday Ham (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK3ct4iOm2HqnOiv8sgMHxA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "QRP Labs (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCamQAZCcd8eF5gPStn-9eIQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Duo (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZof7qI_B6GzfUY4sa-oWvA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Budget Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC18zOVJ7aueiC1_tOud7OcQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Amateur Radio Channel (VK3TBS) (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqD1xmrS4CXOPGW9VdjSD0g",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "RATPAC Amateur Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCibJ6udzA17wU8h5fM8w3Gw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "TIM G5TM Hands-On Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZSapoUEIPcGdSkqCbGtG7Q",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Portable (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ3eRF0sOb-TaaaxXGR3PFA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Deluxe (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMjZU6ooPqrbRaPCqPcoDxw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "pyhamtools releases",
+   "url": "https://github.com/dh1tw/pyhamtools/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "dxcc-json releases",
+   "url": "https://github.com/k0swe/dxcc-json/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "wfweb releases",
+   "url": "https://github.com/adecarolis/wfweb/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "vail-adapter releases",
+   "url": "https://github.com/Vail-CW/vail-adapter/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "vp-digi releases",
+   "url": "https://github.com/sq8vps/vp-digi/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "dsd-neo releases",
+   "url": "https://github.com/arancormonk/dsd-neo/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "gnuradio4 releases",
+   "url": "https://github.com/gnuradio/gnuradio4/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "VK3FS (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxODqyEbv1lUjoEcjLn4z7Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "VA3ELE (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIKV4_S_4lN_cjlVxd6Qtlw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "GM4FVM's radio world",
+   "url": "https://gm4fvm.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "QSO365 - An amateur radio blog by G6NHU (previously A QSO pe",
+   "url": "https://qso365.co.uk/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "ON9DJ (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgIiCgoZ4nRrEs743uZv8_g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "EI3LH Amateur Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9ZFif-x0rRoIHvG3M8CcDw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "KB8VAO (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgyA1W5SmUYgekxtobaB5FQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "VE3IPS Portable Radio Operator (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDPVWBVEcZwlSgBznPwk5WA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "VE3SIF (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYilbaMWKFbiEqgknyA8vNQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "NanoVNA-X releases",
+   "url": "https://github.com/momentics/NanoVNA-X/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Roger G3XBM's (Mainly) Amateur Radio Blog",
+   "url": "https://g3xbm-qrp.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Blog van Tjeerd G. Gaasbeek ( PA3GNZ )",
+   "url": "https://pa3gnz.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "IW5EDI Simone - Ham-Radio - Amateur Radio made in Italy",
+   "url": "https://www.iw5edi.com/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "OZ9QV : Amateur Radio, Propagation and Electronics",
+   "url": "https://oz9qv.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "PAFF - Ham Radio & Flora and Fauna Netherlands",
+   "url": "http://www.pa-ff.nl/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Mount Evelyn DX Report",
+   "url": "https://medxr.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "diario SWL I-56578 Antonio",
+   "url": "https://i56578-swl.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "PA0O ham radio",
+   "url": "https://pa0o-jaap.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "QRZ Forums: Amateur Radio News",
+   "url": "https://forums.qrz.com/index.php?forums/amateur-radio-news.9/index.rss",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "QRZ Forums: Contests, DXpeditions & QSO Parties",
+   "url": "https://forums.qrz.com/index.php?forums/contests-dxpeditions-qso-parties.15/index.rss",
+   "kind": "community",
+   "max": 10
+  },
+  {
+   "name": "QRZ Forums: Videos, Podcasts & Blogs",
+   "url": "https://forums.qrz.com/index.php?forums/videos-podcasts-blogs.114/index.rss",
+   "kind": "community",
+   "max": 10
+  },
+  {
+   "name": "QRZ Forums: General Announcements",
+   "url": "https://forums.qrz.com/index.php?forums/general-announcements.62/index.rss",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Transmission1UK (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5qnNcFbABIfLBz_Xq03wZA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "HOA Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAWvk9JwHRx6x8K1H3VgXvQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Quantum SDR (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnUFnDwaKIU1L7y_Adc6Vyw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "The Broke Ham (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8zoLowqZkoFsRpig4pENPQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Joe N2DI (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1xkIA9at-Ui17d4I7AV52w",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Broken Signal (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuMsTFULFsjGWUPApTcmIOA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "NotaRubicon Productions (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZeBmj9_UNMoqDHSO7QtzXg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Antenna Whisperer - K7RAW (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYrAiWzwlMsNOcSgrNOXSlw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio on the GO (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVFaNZveIz32lEkRkKXkY0g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio Tech (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgG99tprMA9g1t3PvIbbjbQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Syber Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMoIhnVGTaU9mBbTGoEgpqA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Matt M9MCB (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3-kPE3UKt5TeRgd0OXcv1Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "OM0ET (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy7btBpJl8olJlBu3c87eog",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "KK6USY Ham Radio Adventures (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbTOS3UcdsFXn_N7RjQGdHA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Punk Rock Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxwJgZvMZbe_mEd2GLqRHIA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio Gadgets (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIWRFnFC3yTKq74qjSYnpgg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "WD4DAN - Front End Overload (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfwmQV0o1gMZrEEaSXPrf0w",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "HamTech - M0FXB Ham Radio Scanner - DroneTech (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ9XB3QvsIDmgeMyuFsIW5A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "EI3GAB | The Lazy S-Meter (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQTX9RniBZzkPNRNipKjy4g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham-Solo (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfKAB3z7-RjEcvvWusyq-g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio . Magnum Experimentum - Antennas, experiments, eng",
+   "url": "https://www.hamradio.me/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "SDR-Radio.com - Software Defined Radio | Home",
+   "url": "https://www.sdr-radio.com/feed/rss2",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "The Key Geek (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqj2DeXLmxWyJfrBt-FL8PQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Mountain CW OPs (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZdIXU6bKlgvEBzwQYyNCw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "RF Head – HAB & Ham Radio Experimentation | Hamming it up si",
+   "url": "https://rfhead.net/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "The most toys wins… | VK5ZM’s Radio & HobbiesVK5ZM's Radio &",
+   "url": "https://zedm.net/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VK5PAS – Amateur Radio, Short Wave Listening, travel and his",
+   "url": "https://vk5pas.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "PG4I operating portable",
+   "url": "https://jo-pg4i.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "PA9X - Amateur Radio Blog",
+   "url": "https://www.pa9x.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VK1DA.blog | Amateur radio experiences with VK1DA",
+   "url": "https://vk1da.blog/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "dl3tu – german amateur radio station",
+   "url": "https://dl3tu.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "The Radio Amateur Satellite Corporation (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPoywEHopbWLqsFPWONiVqA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Michael KH6ML (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeA4F0s0911gWUPenR3uQCg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "It's all about the Software - Index page",
+   "url": "https://forum.sdr-radio.com/feed?sid=8a323f31f2a6231a708eb75ee277e153",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Dave's Radio Shack (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCexZtyn1mgYmAH636kbsB4Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "CQ en Frecuencia - Radioaficionados (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2Py-FvXz8aYV5ZNqXfiC_g",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Field Built Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuFgKWOXZIKYaTa90ZN3F3Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "ICQ Amateur / Ham Radio Podcast (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqrD_lPlZBLNPJ049IEDKTQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Nexus releases",
+   "url": "https://github.com/kd9taw/Nexus/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Aurora releases",
+   "url": "https://github.com/wifi75/Aurora/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "kondor-weak-signal-modes-decoder releases",
+   "url": "https://github.com/ReLLL/kondor-weak-signal-modes-decoder/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "gqrx releases",
+   "url": "https://github.com/gqrx-sdr/gqrx/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "gr-satellites releases",
+   "url": "https://github.com/daniestevez/gr-satellites/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "sdroxide releases",
+   "url": "https://github.com/dividebysandwich/sdroxide/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "codec2_talkie releases",
+   "url": "https://github.com/sh123/codec2_talkie/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "esp32_loraprs releases",
+   "url": "https://github.com/sh123/esp32_loraprs/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "sdrberry releases",
+   "url": "https://github.com/paulh002/sdrberry/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "LinHT-hw releases",
+   "url": "https://github.com/M17-Project/LinHT-hw/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "modem73 releases",
+   "url": "https://github.com/RFnexus/modem73/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rtlsdr-wsprd releases",
+   "url": "https://github.com/Guenael/rtlsdr-wsprd/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "hftrx releases",
+   "url": "https://github.com/ua1arn/hftrx/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Open25-DM32 releases",
+   "url": "https://github.com/tylerwatt12/Open25-DM32/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "dvmhost releases",
+   "url": "https://github.com/DVMProject/dvmhost/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "radio_tool releases",
+   "url": "https://github.com/v0l/radio_tool/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "vuurwerk-firmware releases",
+   "url": "https://github.com/Tokeloshe/vuurwerk-firmware/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "mpad releases",
+   "url": "https://github.com/joergschultzelutter/mpad/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "APRS-PropView releases",
+   "url": "https://github.com/RF-YVY/APRS-PropView/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "AX25_POPT releases",
+   "url": "https://github.com/DerHirschi/AX25_POPT/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OpenNEC releases",
+   "url": "https://github.com/maurymarkowitz/OpenNEC/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "qFT8 releases",
+   "url": "https://github.com/lquesada/qFT8/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "aprsd releases",
+   "url": "https://github.com/PolaricServer/aprsd/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rigplane-core releases",
+   "url": "https://github.com/rigplane/rigplane-core/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "uv-k5-firmware-ta1js releases",
+   "url": "https://github.com/bcanata/uv-k5-firmware-ta1js/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SOTAcat releases",
+   "url": "https://github.com/SOTAmat/SOTAcat/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "APRSsharp releases",
+   "url": "https://github.com/CBielstein/APRSsharp/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "WsprryPi releases",
+   "url": "https://github.com/WsprryPi/WsprryPi/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "m17-fme releases",
+   "url": "https://github.com/lwvmobile/m17-fme/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "anytone-cps releases",
+   "url": "https://github.com/xbenkozx/anytone-cps/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "flexpacket releases",
+   "url": "https://github.com/andreaspeters/flexpacket/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "noaacap releases",
+   "url": "https://github.com/K2IE/noaacap/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OpenDMR releases",
+   "url": "https://github.com/va3bpf/OpenDMR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "CatRadio releases",
+   "url": "https://github.com/PianetaRadio/CatRadio/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Lyra-SDR-cpp releases",
+   "url": "https://github.com/N8SDR1/Lyra-SDR-cpp/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "FDLog_Enhanced releases",
+   "url": "https://github.com/scotthibbs/FDLog_Enhanced/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "quansheng_toolkit releases",
+   "url": "https://github.com/knoinok/quansheng_toolkit/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "AXLoRaTNC releases",
+   "url": "https://github.com/MichTronics/AXLoRaTNC/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "pyCluster releases",
+   "url": "https://github.com/AI3I/pyCluster/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "zbitx releases",
+   "url": "https://github.com/drexjj/zbitx/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "isobar releases",
+   "url": "https://github.com/skgsara/isobar/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Vessel releases",
+   "url": "https://github.com/afterplanet/Vessel/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "hellocontest releases",
+   "url": "https://github.com/ftl/hellocontest/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ATU-10_NG releases",
+   "url": "https://github.com/DL8UG/ATU-10_NG/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "x6100-js8 releases",
+   "url": "https://github.com/randal007/x6100-js8/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "hfmodem releases",
+   "url": "https://github.com/sstjohn/hfmodem/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OpenDVM releases",
+   "url": "https://github.com/DB0SL/OpenDVM/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "app_rpt__ultra releases",
+   "url": "https://github.com/AI3I/app_rpt__ultra/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "PK232py releases",
+   "url": "https://github.com/oe3gas/PK232py/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "AntennaSim releases",
+   "url": "https://github.com/EA1FUO/AntennaSim/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "esp32_loradv releases",
+   "url": "https://github.com/sh123/esp32_loradv/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "meshsat releases",
+   "url": "https://github.com/meshsat/meshsat/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "aprscot releases",
+   "url": "https://github.com/snstac/aprscot/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rs41-nfw releases",
+   "url": "https://github.com/Nevvman18/rs41-nfw/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OscarWatch-Tracker releases",
+   "url": "https://github.com/magicbug/OscarWatch-Tracker/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ArcticTracker-ESP32 releases",
+   "url": "https://github.com/Hamlabs/ArcticTracker-ESP32/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "polarscope releases",
+   "url": "https://github.com/polarscope-studio/polarscope/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "esp32-cyd-ham-dashboard releases",
+   "url": "https://github.com/HenrysCat/esp32-cyd-ham-dashboard/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "RadioConsole2 releases",
+   "url": "https://github.com/W3AXL/RadioConsole2/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "cyd-dashboard releases",
+   "url": "https://github.com/Matt-Housley/cyd-dashboard/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ESP32-ATV releases",
+   "url": "https://github.com/ok1cdj/ESP32-ATV/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "aprs-weather-submit releases",
+   "url": "https://github.com/rhymeswithmogul/aprs-weather-submit/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "FBSAT59 releases",
+   "url": "https://github.com/JF9SOM/FBSAT59/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ProjectUltra releases",
+   "url": "https://github.com/secup/ProjectUltra/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Hush releases",
+   "url": "https://github.com/kc1wzq/Hush/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "tciadapter releases",
+   "url": "https://github.com/ftl/tciadapter/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "webapp2 releases",
+   "url": "https://github.com/PolaricServer/webapp2/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ArtemisSDR releases",
+   "url": "https://github.com/kk68/ArtemisSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "cloudlog-helper releases",
+   "url": "https://github.com/SydneyOwl/cloudlog-helper/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "wsjtx-go releases",
+   "url": "https://github.com/k0swe/wsjtx-go/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ft8ts releases",
+   "url": "https://github.com/e04/ft8ts/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "M5-ESP32-keyer releases",
+   "url": "https://github.com/ok1cdj/M5-ESP32-keyer/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "aprsmap releases",
+   "url": "https://github.com/andreaspeters/aprsmap/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ESP32-ham-combo releases",
+   "url": "https://github.com/HF7A/ESP32-ham-combo/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "g106-open releases",
+   "url": "https://github.com/He-no3opbc9l/g106-open/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ft_ham releases",
+   "url": "https://github.com/pablots25/ft_ham/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "radio-gateway releases",
+   "url": "https://github.com/ukbodypilot/radio-gateway/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Ground-Station-Suite releases",
+   "url": "https://github.com/DynamiX-Labs/Ground-Station-Suite/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "m17 releases",
+   "url": "https://github.com/jancona/m17/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "CloudlogTCI releases",
+   "url": "https://github.com/anthonydiiorio/CloudlogTCI/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "solid-sdr releases",
+   "url": "https://github.com/daveisadork/solid-sdr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "libmodem releases",
+   "url": "https://github.com/iontodirel/libmodem/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "meshcore-client releases",
+   "url": "https://github.com/OffbandMesh/meshcore-client/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "kel-agent releases",
+   "url": "https://github.com/k0swe/kel-agent/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "cw4i releases",
+   "url": "https://github.com/nextzlog/cw4i/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "forester releases",
+   "url": "https://github.com/k0swe/forester/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "xombe releases",
+   "url": "https://github.com/x0rro/xombe/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "hackrf releases",
+   "url": "https://github.com/greatscottgadgets/hackrf/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoapySDR releases",
+   "url": "https://github.com/pothosware/SoapySDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "RFAnalyzer releases",
+   "url": "https://github.com/demantz/RFAnalyzer/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "CubeSatSim releases",
+   "url": "https://github.com/alanbjohnston/CubeSatSim/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "sdrmm releases",
+   "url": "https://github.com/Newspicel/sdrmm/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "gqrx-scanner releases",
+   "url": "https://github.com/neural75/gqrx-scanner/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Si5351Arduino releases",
+   "url": "https://github.com/etherkit/Si5351Arduino/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OrcSDR releases",
+   "url": "https://github.com/hardcoreerik/OrcSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "MeshTNC releases",
+   "url": "https://github.com/datapartyjs/MeshTNC/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoapyRTLSDR releases",
+   "url": "https://github.com/pothosware/SoapyRTLSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "esp32-sdr-trx releases",
+   "url": "https://github.com/jochenhammes/esp32-sdr-trx/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "VibeSDR releases",
+   "url": "https://github.com/Stuey3D/VibeSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "MeshCom-Firmware releases",
+   "url": "https://github.com/icssw-org/MeshCom-Firmware/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ReticulumHF releases",
+   "url": "https://github.com/LFManifesto/ReticulumHF/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ax25-rs releases",
+   "url": "https://github.com/thombles/ax25-rs/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "mbelib-neo releases",
+   "url": "https://github.com/arancormonk/mbelib-neo/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "supply-drop-bbs releases",
+   "url": "https://github.com/Mesh-America/supply-drop-bbs/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "FernSDR releases",
+   "url": "https://github.com/Steven9101/FernSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "m20-custom-firmware releases",
+   "url": "https://github.com/sq2ips/m20-custom-firmware/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "aprspy releases",
+   "url": "https://github.com/nsnw/aprspy/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "waveshark releases",
+   "url": "https://github.com/v0l/waveshark/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "adif-parser-ts releases",
+   "url": "https://github.com/k0swe/adif-parser-ts/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "sdrkit releases",
+   "url": "https://github.com/romartak/sdrkit/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Baofeng-Logo-Flasher releases",
+   "url": "https://github.com/XoniBlue/Baofeng-Logo-Flasher/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "mayhem-firmware releases",
+   "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "inspectrum releases",
+   "url": "https://github.com/miek/inspectrum/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "uhd releases",
+   "url": "https://github.com/EttusResearch/uhd/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoftRF releases",
+   "url": "https://github.com/lyusupov/SoftRF/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rtl-sdr-scanner-cpp releases",
+   "url": "https://github.com/shajen/rtl-sdr-scanner-cpp/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "readsb releases",
+   "url": "https://github.com/wiedehopf/readsb/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "volk releases",
+   "url": "https://github.com/gnuradio/volk/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "tezuka_fw releases",
+   "url": "https://github.com/F5OEO/tezuka_fw/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "maia-sdr releases",
+   "url": "https://github.com/maia-sdr/maia-sdr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "skies-adsb releases",
+   "url": "https://github.com/machineinteractive/skies-adsb/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SIGpi releases",
+   "url": "https://github.com/joecupano/SIGpi/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoapyHackRF releases",
+   "url": "https://github.com/pothosware/SoapyHackRF/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rtl-sdr-rs releases",
+   "url": "https://github.com/ccostes/rtl-sdr-rs/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Dump1090 releases",
+   "url": "https://github.com/gvanem/Dump1090/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoapyRemote releases",
+   "url": "https://github.com/pothosware/SoapyRemote/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoapySDRPlay3 releases",
+   "url": "https://github.com/pothosware/SoapySDRPlay3/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "spectre releases",
+   "url": "https://github.com/spectregrams/spectre/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SoapyPlutoSDR releases",
+   "url": "https://github.com/pothosware/SoapyPlutoSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "aryaos releases",
+   "url": "https://github.com/snstac/aryaos/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "meshtastic-prometheus-exporter releases",
+   "url": "https://github.com/hacktegic/meshtastic-prometheus-exporter/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "sdrpp-esp-sdr-source releases",
+   "url": "https://github.com/z2labs/sdrpp-esp-sdr-source/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "MeshTerm releases",
+   "url": "https://github.com/jpmartineau/MeshTerm/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Cascade-SDR releases",
+   "url": "https://github.com/rzfk2v/Cascade-SDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "esp-rtl-sdr releases",
+   "url": "https://github.com/hardcoreerik/esp-rtl-sdr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "fm_tune releases",
+   "url": "https://github.com/viraptor/fm_tune/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "rtlsdr-next releases",
+   "url": "https://github.com/mattdelashaw/rtlsdr-next/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "esp-sdr-bridge releases",
+   "url": "https://github.com/z2labs/esp-sdr-bridge/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ham-study releases",
+   "url": "https://github.com/y1feng200156/ham-study/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "mmng-ui releases",
+   "url": "https://github.com/lingfish/mmng-ui/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "lbgpsdo releases",
+   "url": "https://github.com/hamarituc/lbgpsdo/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "50ohm-pocket releases",
+   "url": "https://github.com/DARC-e-V/50ohm-pocket/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "esp32_codec2_arduino releases",
+   "url": "https://github.com/sh123/esp32_codec2_arduino/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "enyojs-hamdashboard releases",
+   "url": "https://github.com/andreaspeters/enyojs-hamdashboard/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "ZPTTLink releases",
+   "url": "https://github.com/maxhayim/ZPTTLink/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "meshsat-android releases",
+   "url": "https://github.com/meshsat/meshsat-android/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "morse-master releases",
+   "url": "https://github.com/w84death/morse-master/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "reticulum-router releases",
+   "url": "https://github.com/ReticulaLabs/reticulum-router/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Navi releases",
+   "url": "https://github.com/Supermagnum/Navi/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "maidenhead releases",
+   "url": "https://github.com/logocomune/maidenhead/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Griduino releases",
+   "url": "https://github.com/barry-ha/Griduino/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "PU2REO_DVFO releases",
+   "url": "https://github.com/PU2REO/PU2REO_DVFO/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Hearthwave releases",
+   "url": "https://github.com/Xpiatio/Hearthwave/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "swift-sgp4 releases",
+   "url": "https://github.com/csanfilippo/swift-sgp4/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "wsjt-x-improved releases",
+   "url": "https://sourceforge.net/projects/wsjt-x-improved/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Log4OM",
+   "url": "https://www.log4om.com/feed/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "WriteLog",
+   "url": "https://writelog.com/feed",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "FlexRadio SmartSDR",
+   "url": "https://www.flexradio.com/category/software/smartsdr/feed/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "wsjt releases",
+   "url": "https://sourceforge.net/projects/wsjt/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "mshv releases",
+   "url": "https://sourceforge.net/projects/mshv/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "jtdx-improved releases",
+   "url": "https://sourceforge.net/projects/jtdx-improved/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "yetanotheraprsc releases",
+   "url": "https://sourceforge.net/projects/yetanotheraprsc/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "trustedqsl releases",
+   "url": "https://sourceforge.net/projects/trustedqsl/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "repeater-start releases",
+   "url": "https://sourceforge.net/projects/repeater-start/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "RMS Express",
+   "url": "https://winlink.org/feed",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "DSD+",
+   "url": "https://www.dsdplus.com/feed/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "FreeDMR",
+   "url": "https://www.freedmr.uk/index.php/feed/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "echoes releases",
+   "url": "https://sourceforge.net/projects/echoes/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "kb1oiq-andysham releases",
+   "url": "https://sourceforge.net/projects/kb1oiq-andysham/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "wsjt-z releases",
+   "url": "https://sourceforge.net/projects/wsjt-z/rss?path=/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "SatNOGS",
+   "url": "https://satnogs.org/feed/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "DigiRig",
+   "url": "https://digirig.net/feed/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Digital Radio Mondiale Dream releases",
+   "url": "https://sourceforge.net/p/drm/activity/feed",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "CloudRF",
+   "url": "https://cloudrf.com/feed/",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "cqrlog releases",
+   "url": "https://github.com/ok2cqr/cqrlog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "LIMARC.org",
+   "url": "https://limarc.org/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Eastern Massachusetts ARRL",
+   "url": "https://ema.arrl.org/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "CQ WW Blog",
+   "url": "https://cqww.com/blog/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Recent Questions - Amateur Radio Stack Exchange",
+   "url": "https://ham.stackexchange.com/feeds",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "The WSJT GROUP",
+   "url": "https://groups.io/g/wsjtgroup/rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "https://groups.io/g/POTA",
+   "url": "https://groups.io/g/POTA/rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "#qrp",
+   "url": "https://mastodon.social/tags/qrp.rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "#pota",
+   "url": "https://mastodon.social/tags/pota.rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "DXLab",
+   "url": "https://groups.io/g/DXLab/rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "https://groups.io/g/antennas",
+   "url": "https://groups.io/g/antennas/rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "#hamradio",
+   "url": "https://mastodon.social/tags/hamradio.rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "#ft8",
+   "url": "https://mastodon.social/tags/ft8.rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "#hamr",
+   "url": "https://mastodon.social/tags/hamr.rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "WRTC 2026 UK",
+   "url": "https://www.wrtc2026.org/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Potomac Valley Radio Club",
+   "url": "https://www.pvrc.org/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Eau Claire Amateur Radio Club",
+   "url": "https://www.ecarc.org/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "#amateurradio",
+   "url": "https://mastodon.social/tags/amateurradio.rss",
+   "kind": "community",
+   "max": 10,
+   "ai_only": true
+  },
+  {
+   "name": "Yankee Clipper Contest Club",
+   "url": "https://yccc.org/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Western Massachusetts ARRL",
+   "url": "https://wma.arrl.org/feed/",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Amateur Radio Emergency Data Network",
+   "url": "https://www.arednmesh.org/rss.xml",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Ham Nation",
+   "url": "https://www.spreaker.com/show/4770269/episodes/feed",
+   "kind": "news",
+   "max": 10
+  },
+  {
+   "name": "Google News: MARS",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22Army+MARS%22+OR+%22Air+Force+MARS%22+OR+%22Navy-Marine+Corps+MARS%22+OR+%22Military+Auxiliary+Radio+System%22",
+   "kind": "news",
+   "max": 12,
+   "ai_only": true,
+   "every": 2,
+   "slot": 1
+  },
+  {
+   "name": "Google News: SHARES",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22SHARES%22+%22HF%22+radio+OR+%22Shared+Resources%22+%22amateur+radio%22",
+   "kind": "news",
+   "max": 12,
+   "ai_only": true,
+   "every": 2,
+   "slot": 1
+  },
+  {
+   "name": "Google News: SKYWARN",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=SKYWARN+%22amateur+radio%22+OR+%22ham+radio%22",
+   "kind": "news",
+   "max": 12,
+   "ai_only": true,
+   "every": 2,
+   "slot": 1
+  },
+  {
+   "name": "Google News: CERT / drills",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22amateur+radio%22+%22emergency+drill%22+OR+%22Simulated+Emergency+Test%22+OR+%22CERT%22+OR+%22field+day%22",
+   "kind": "news",
+   "max": 12,
+   "ai_only": true,
+   "every": 2,
+   "slot": 1
+  },
+  {
+   "name": "Google News: ARES / RACES",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22Amateur+Radio+Emergency+Service%22+OR+%22Radio+Amateur+Civil+Emergency+Service%22+OR+%22ARES%22+%22amateur+radio%22",
+   "kind": "news",
+   "max": 12,
+   "ai_only": true,
+   "every": 2,
+   "slot": 1
+  },
+  {
+   "name": "Google News: Winlink",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=Winlink+OR+%22emergency+communications%22+%22amateur+radio%22",
+   "kind": "news",
+   "max": 12,
+   "ai_only": true,
+   "every": 2,
+   "slot": 1
+  },
+  {
+   "name": "Google News: disaster response",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22ham+radio%22+OR+%22amateur+radio%22+volunteers+hurricane+OR+wildfire+OR+flood+OR+storm+OR+blackout",
+   "kind": "news",
+   "max": 12,
+   "ai_only": true,
+   "every": 2,
+   "slot": 1
+  },
+  {
+   "name": "250LBOFYAESU (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIRtgbY4ExR1-AuaIFh53Hw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio & Emergency Communications (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAC7_3nFqWid_gAq43fGIHA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "NC4XL Dom (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRSWj9owy5ao61ZXyHPy2Xg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "AK6RD POTA (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWwrox_r_g25yubfy7B5YHg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "The Ham Shack (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWkr3NxUABQfMg3MbG_yacg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Family On The Air (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjh_RBULF8CxIilmRmerJqA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "GM5ALX (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoWPI1bypvE00kgXhnak5uw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "My Ham Radio Journey (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyTjaGINfpz2LxuuGClraKQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Rookie (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkffBq3x94Y59KRHmeN_Szw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Every Day is Field Day (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrWL0TXjIooLEot8_VrhJRw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "K9KJ - CW fans (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwBmOrGQHHCvA9htO7qROEw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "The Morse Hub (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT9eRvA86FpgWWzbdo06q4w",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Reality G6PNH (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH0THjjAYqGDDjwuWqx4gCQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio, POTA, and Projects (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeLnyOzFvS7m0kO_oo7UFMw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Passion (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrpv8jWoL8KP9r_ZdBll2dg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "IZ3GWJ Crisna (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGrJytlyLwhMBH9sz1V8w6Q",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "M0KCB Portable Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpPkltdRz1lQZuvW42KZZ1g",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Novice-Friendly Radio Blog by M7MCQ",
+   "url": "https://tommcquiggan.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "The QRP Adventures of VE3FI",
+   "url": "https://ve3clq.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "EvoHam: Digital Voice for Ham Radio",
+   "url": "https://evoham.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "IW7EFJ Marco (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCv6eilsvOlCy9ZOdrHErUxA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Jay N4GO (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgq2iwUAgi-ScBV2CP27qgg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Libre Space Foundation",
+   "url": "https://www.libre.space/news/rss.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Gloucester County Amateur Radio Club (W2MMD) (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHi3sAuEY374AIstXNANUOw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "EA9ADD Radioaficionado (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL1yWQYHJMgTmZE1YJMRG1w",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "KE6VRK (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDL-MdwMK4jQrDudKyGF-eg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Alliance Amateur Radio Network (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCs7YqsNy0Qa_yWEwcaKRdmQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Dave Richards AA7EE",
+   "url": "https://aa7ee.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "arXiv: ionosphere & HF propagation",
+   "url": "https://export.arxiv.org/api/query?search_query=%28abs:ionosphere+OR+abs:ionospheric%29+AND+%28abs:HF+OR+abs:propagation+OR+abs:amateur+OR+abs:radio%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+   "kind": "research",
+   "max": 6,
+   "every": 4,
+   "slot": 1
+  },
+  {
+   "name": "arXiv: amateur radio",
+   "url": "http://export.arxiv.org/api/query?search_query=abs:%22amateur+radio%22+OR+abs:%22ham+radio%22+OR+abs:WSPR+OR+abs:HamSCI&sortBy=submittedDate&sortOrder=descending&max_results=25",
+   "kind": "research",
+   "max": 6,
+   "every": 4,
+   "slot": 2
+  },
+  {
+   "name": "AGU Radio Science",
+   "url": "https://agupubs.onlinelibrary.wiley.com/feed/1944799x/most-recent",
+   "kind": "research",
+   "max": 5,
+   "only": "ionos|iono|\\bHF\\b|high[- ]frequency|propagat|sporadic|scintill|\\bTEC\\b|total electron|radio blackout|absorption|geomagnetic storm|sunspot|solar flare|meteor scatter|tropospher|ducting|over[- ]the[- ]horizon|\\bVLF\\b|\\bLF\\b|\\bMF\\b|\\bVHF\\b|\\bUHF\\b|ham|amateur|WSPR",
+   "every": 4,
+   "slot": 3
+  },
+  {
+   "name": "AGU Space Weather",
+   "url": "https://agupubs.onlinelibrary.wiley.com/feed/15427390/most-recent",
+   "kind": "research",
+   "max": 5,
+   "only": "ionos|iono|\\bHF\\b|high[- ]frequency|propagat|sporadic|scintill|\\bTEC\\b|total electron|radio blackout|absorption|geomagnetic storm|sunspot|solar flare|meteor scatter|tropospher|ducting|over[- ]the[- ]horizon|\\bVLF\\b|\\bLF\\b|\\bMF\\b|\\bVHF\\b|\\bUHF\\b|ham|amateur|WSPR",
+   "every": 4,
+   "slot": 0
+  },
+  {
+   "name": "J. Atmospheric & Solar-Terrestrial Physics",
+   "url": "https://rss.sciencedirect.com/publication/science/13646826",
+   "kind": "research",
+   "max": 4,
+   "only": "ionos|iono|\\bHF\\b|high[- ]frequency|propagat|sporadic|scintill|\\bTEC\\b|total electron|radio blackout|absorption|geomagnetic storm|sunspot|solar flare|meteor scatter|tropospher|ducting|over[- ]the[- ]horizon|\\bVLF\\b|\\bLF\\b|\\bMF\\b|\\bVHF\\b|\\bUHF\\b|ham|amateur|WSPR",
+   "every": 4,
+   "slot": 1
+  },
+  {
+   "name": "Annales Geophysicae",
+   "url": "https://angeo.copernicus.org/xml/rss2_0.xml",
+   "kind": "research",
+   "max": 4,
+   "only": "ionos|propagat|\\bHF\\b|radio|scintill|sporadic",
+   "every": 4,
+   "slot": 2
+  },
+  {
+   "name": "wsjtx releases",
+   "url": "https://github.com/WSJTX/wsjtx/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "openhamclock releases",
+   "url": "https://github.com/accius/openhamclock/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Justin S (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe0TAiwIRwyNn8hy0gaLefw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "intercept releases",
+   "url": "https://github.com/smittix/intercept/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "mercury releases",
+   "url": "https://github.com/Rhizomatica/mercury/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "qmx-panadapter releases",
+   "url": "https://github.com/SteffenLav/qmx-panadapter/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "OpsLog releases",
+   "url": "https://github.com/GregTroar/OpsLog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "zLog releases",
+   "url": "https://github.com/jr8ppg/zLog/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "KH6WI - Making Waves Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-_j5v8c_PlLsqliGCXFfOQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Vienna Wireless Society (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbcSJVsLv8GTpvwi3qi8kjw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Michael, AF0F (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqF3CS0f2HKS_21nog4Hn7w",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "N8NK QRP (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoV7Bekk4G0o84zu9HwT3RA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "kv4p-ht releases",
+   "url": "https://github.com/VanceVagell/kv4p-ht/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "meshing-around releases",
+   "url": "https://github.com/SpudGunMan/meshing-around/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "uv-k1-k5v3-firmware-custom releases",
+   "url": "https://github.com/armel/uv-k1-k5v3-firmware-custom/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Amp Repair Guy (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLWPeYFn8Hy6WaCSB3e5arw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Johnboy's Radio & Electronics Workbench (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbcBIsrdLjHW73gdgp7C2dQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "DX RADIO SHOP (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQZ7R9JngB3TqrgwF0hyLIA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "kd5smf (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb543C_67tv0rlIjQhdVFSw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "OpenX6X00 releases",
+   "url": "https://github.com/Guru-RF/OpenX6X00/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "WaveLogGate releases",
+   "url": "https://github.com/wavelog/WaveLogGate/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "UA3REO-DDC-Transceiver releases",
+   "url": "https://github.com/XGudron/UA3REO-DDC-Transceiver/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Our HAM Station - Notes on the construction and operation of",
+   "url": "https://stationproject.blog/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "With Varying Frequency - Amateur Radio Ponderings | by Steve",
+   "url": "https://k9zw.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio DX - Discover & Have Fun With Amateur Radio!",
+   "url": "https://hamradiodx.net/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Mac Ham Radio – Mac Ham Radio — Devoted to Amateur Radio Ope",
+   "url": "https://machamradio.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Blog or Die! | Thoughts and commentary on politics, technolo",
+   "url": "https://www.blogordie.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "robot36 releases",
+   "url": "https://github.com/xdsopl/robot36/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "horusdemodlib releases",
+   "url": "https://github.com/projecthorus/horusdemodlib/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "HTCommander releases",
+   "url": "https://github.com/Ylianst/HTCommander/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "POTACAT releases",
+   "url": "https://github.com/Waffleslop/POTACAT/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "gr-m17 releases",
+   "url": "https://github.com/M17-Project/gr-m17/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Nashville Amateur Radio Club",
+   "url": "https://nashvilleamateurradio.club/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "ve3ips",
+   "url": "https://ve3ips.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "vardeFM releases",
+   "url": "https://github.com/notepid/vardeFM/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "graywolf releases",
+   "url": "https://github.com/chrissnell/graywolf/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "APRSLocus releases",
+   "url": "https://github.com/dariondong/APRSLocus/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "macwinlink-releases releases",
+   "url": "https://github.com/jjones9527/macwinlink-releases/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Ham Radio Gizmos (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCARVdeho1VcCIpZCnofEgKA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "hamclock releases",
+   "url": "https://github.com/openhamclock/hamclock/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "freedv-gui releases",
+   "url": "https://github.com/freedv/freedv-gui/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "aprsd (craigerl) releases",
+   "url": "https://github.com/craigerl/aprsd/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "Arctic DX",
+   "url": "https://arcticdx.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "ESP32APRS_Audio releases",
+   "url": "https://github.com/nakhonthai/ESP32APRS_Audio/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "usdx-pebblehf releases",
+   "url": "https://github.com/mspiceland/usdx-pebblehf/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "liquid-dsp releases",
+   "url": "https://github.com/jgaeddert/liquid-dsp/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "SDRangel (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCygGbLEzzFMzBBQ3XSKt-Dg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "NCCC-Secretary (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIDvjtNBKtT_j-kHvMHEgCw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "WA5AZQ Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChPGWb1mag77s8MW-bClSrA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Level UP EE Lab (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXXutX59JAHWm-tjSjv30uA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "BrowSDR releases",
+   "url": "https://github.com/jLynx/BrowSDR/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "VK1DI's Blog",
+   "url": "https://vk1di.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Catterblog",
+   "url": "https://catterblog.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Amateur Radio Station WB0ISG – A site devoted to CW and QRP ",
+   "url": "https://wb0isg.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "MakingRadioWaves (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6UwE47xvEDNCzQFbKP0ZcA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "DL1HBT – Meine Amateurfunk-Aktivitäten",
+   "url": "https://dl1hbt.wpcomstaging.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Rig-Control-Web releases",
+   "url": "https://github.com/jbdubbs/Rig-Control-Web/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "DK3WN SatBlog – …it's all about one thing",
+   "url": "https://www.satblog.info/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "vk2mg – Alan Hargreaves' adventures in Amateur Radio",
+   "url": "https://vk2mg.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Bill VK1RT SOTA Activation Reports",
+   "url": "https://vk1mcwsota.home.blog/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "MM0OPX Field Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGdQWA7kHTQRwXuPHk2vbhA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Nord-Ostsee-Rundspruch | Das Amateurfunkmagazin für die DARC",
+   "url": "https://nord-ostsee-rundspruch.de/feed/podcast/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "W3KW RESTORATION REPAIR PRESERVATION (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3ExAQSP5jV-Z2APTomsPfQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Yet Another Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAI6Q9ikMSkVFBIzit5FSYw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "wl2k-go releases",
+   "url": "https://github.com/la5nta/wl2k-go/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Carsten Dauer - DM9EE (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCATNotfES_JmAKDhkshIgeg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Ham Radio Launchpad (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChqSdwMKq53gaPa6x5JRV6A",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Amateur Radio Lighthouse Society – Contacting the Light Beac",
+   "url": "https://arlhs.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "M0AWS Amateur Radio – A legacy of service, a future of innov",
+   "url": "https://m0aws.co.uk/?feed=rss2",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "The Twitchy Key - K4OCY (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1eWFNDfAEC9csEy2ud7QEQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Preview of SDR Receivers | World of Receivers and Transmitte",
+   "url": "https://rx-tx.info/rss.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Dan_in_SD (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC--wA4U6RSHSkXmT-Krwsbg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "The Gaz Lab (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7Pj3J8v72sMoYv88_Wi5Vg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "KR8L Blog",
+   "url": "https://kr8l.wordpress.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "SpaceWeatherLive.com",
+   "url": "https://www.spaceweatherlive.com/rss_news.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "APRS Forum",
+   "url": "https://aprs.forum/feed.atom",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "tx-5dr releases",
+   "url": "https://github.com/boybook/tx-5dr/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "KM1NDY – A Secret Little Adventure Ham Radio Blog",
+   "url": "https://km1ndy.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "It’s Ham Radio - Amateur Radio News & Blog",
+   "url": "https://itshamradio.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Humber Fortress DX Amateur Radio Club ( M0HFC & MX0HFC & M6C",
+   "url": "https://hfdxarc.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "ImageToolbox releases",
+   "url": "https://github.com/T8RIN/ImageToolbox/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "pySSTV releases",
+   "url": "https://github.com/dnet/pySSTV/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "open-hamclock-backend releases",
+   "url": "https://github.com/openhamclock/open-hamclock-backend/releases.atom",
+   "kind": "code",
+   "max": 10
+  },
+  {
+   "name": "Signal Identification Wiki",
+   "url": "https://www.sigidwiki.com/index.php?title=Special:RecentChanges&feed=atom",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VMARC or Virginia Mountain Amateur Radio Club (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQGMQ8r5Eddn2dQ4G2LvVzQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Front DE",
+   "url": "https://uska.ch/de/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Föreningen Sveriges Sändareamatörer",
+   "url": "https://www.ssa.se/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Zip Your Coat Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDaCRuTSzNah81QrJfz1MhQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Tropical band (60m",
+   "url": "https://60mband.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "WW1L",
+   "url": "https://blog.dxers.info/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Radio Club Rio Gallegos LU1XA Oficial (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnxsa0_cSaoGqyT4sYrV7pw",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "N2ZXX Ham Operator (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIpQaWyuLcb8yojl9qLa2ZA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Suomen Radioamatööriliitto",
+   "url": "https://www.sral.fi/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Unión de Radioaficionados Españoles",
+   "url": "https://www.ure.es/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Halifax And District Amateur Radio Society (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJeqjAHYOYYp-YZIxzm9heQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "TinyGS — Open Source Global Satellite Network",
+   "url": "https://tinygs.com/rss.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "DARC Ortsverband Ratzeburg (E39) – Amateurfunk im Herzogtum ",
+   "url": "https://darc-e39.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Home",
+   "url": "https://oevsv.at/rss-news.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "GT Retro World (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBQ4H2ibGeLjyrZLCGXZ-ug",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Contestspalten",
+   "url": "https://contestspalten.ssa.se/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Shannon KC1OHT / M0OHT (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCu9v9Cf_kH7YnMIXZWHPAaw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Scout75 (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQP0R5hTdP-n0yUr8yBU0vg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "SAC – Scandinavian Activity Contest | Polar Contesting",
+   "url": "https://www.sactest.net/blog/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "zerosdr releases",
+   "url": "https://github.com/nullbeing/zerosdr/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Magyar Rádióamatőr Szövetség (MRASZ)",
+   "url": "https://mrasz.hu/?format=feed&type=rss",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "OM8KT (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh8VqPAF_Mg_nxY1xezrhYQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "DM32-nxdn-p25 releases",
+   "url": "https://github.com/donttellmeimcute/DM32-nxdn-p25/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "reticulum-kt releases",
+   "url": "https://github.com/torlando-tech/reticulum-kt/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "Concursos URE",
+   "url": "https://concursos.ure.es/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VRZA – de officiële website van de Vereniging van Radio Zend",
+   "url": "https://www.vrza.nl/wp/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "é»å°ç²¾é elfRadio Â· VK7KSM",
+   "url": "https://elfradio.net/feed.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "POTA Babe (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCO9ZsFRBS6U66d0e3ILkDMA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "RadioFoundryGateway releases",
+   "url": "https://github.com/RadioFoundry/RadioFoundryGateway/releases.atom",
+   "kind": "code",
+   "max": 5
+  },
+  {
+   "name": "The WTF (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnuteiujqB4PIhtBSkuQlKQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "g3wdg (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCj1lsBSsOP5yrCeGRQ344LA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Aleksandra Rohde (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjhxOWpuBwwpKkSmp-Buc3Q",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Granite State Amateur Radio Association (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFk3W10CVe-BaRAbmp0voQw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "KM6LYW Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0xIV_cFUMBxjaoBWwGNzAQ",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Amateur Radio club serving central Norfolk, UK",
+   "url": "https://norfolkamateurradio.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "pzk.org.pl | Polski Związek Krótkofalowców",
+   "url": "https://pzk.org.pl/pl/feed.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Society of Amateur Radio Astronomers (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-SzptAQZ-20c9CkRb9ZPxw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Hamradio weblog van Vincent \"Vin\" Volmer | PE2V (ex PE2VAV -",
+   "url": "https://pe2v.nl/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Home | SWL Radio",
+   "url": "https://swlradio.eu/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Waters and Stanton (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeb4VxO5d1K5cjA5jRq0Lpg",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Jeremy Clark (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEoE7vE3avJPYUfpfgSliDw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "Scott NB0W (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnN_VWz4yNEMgTrCUJTnVeA",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "lonewolfhamradio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0jl_xWdIBcMS12ABya2MRw",
+   "kind": "video",
+   "max": 4
+  },
+  {
+   "name": "AGCW – Arbeitsgemeinschaft Telegrafie e.V.",
+   "url": "https://www.agcw.de/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "News",
+   "url": "https://mrasz.org/?format=feed&type=rss",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "The UK Six Metre Group",
+   "url": "https://uksmg.org/feed/news/rss/0",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "House of Ham (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4VCotrfQ2ijq8CtvCOXHZQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "WRTC 2030 Croatia — World Radiosport Team Championship",
+   "url": "https://wrtc2030.hr/news.xml",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Torbey Eubanks,N7KIX, Novice Radio College (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCutKh3Sk6vhm9gVOKU0Sv9Q",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "FEPLabs Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEL4Ym9bt8WsiV6lVfmj5ew",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Mike N2MAK (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCw6TzEAe491KCYeHQFDl7Bg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Coffee, Coax & Computers (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPwanLEJJQKjCYkJ2nimIKg",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Akademisk Radioklubb – LA1K / LA1ARK / LA1UKA",
+   "url": "https://www.la1k.no/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Island Ham Radio (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcSFvZTu4zgiba-suGcxeXA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Q26 (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh0QmsIGnYJUgSNa4HYcvoA",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "Musa Anderson Kaseh YD9MBM (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-2VtPA8GrS5FCSkgG9oFqQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "George (YouTube)",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMRMmKksHA8lREUMcEB_-XQ",
+   "kind": "video",
+   "max": 10
+  },
+  {
+   "name": "World Radiosport Team Championship",
+   "url": "https://wrtc.info/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Stillwater Amateur Radio Association – SARA – The Best Amate",
+   "url": "https://radioham.org/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "SLOVHF.NET - S5 VHF-UHF-SHF PORTAL",
+   "url": "https://slovhf.net/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "9A VHF-UHF-SHF portal",
+   "url": "https://hrvhf.net/index.php?format=feed&type=rss",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "NG3K DX operations",
+   "url": "https://www.ng3k.com/adxo.xml",
+   "kind": "news",
+   "max": 15
+  },
+  {
+   "name": "The DXZone",
+   "url": "https://www.dxzone.com/feed/",
+   "kind": "news",
+   "max": 15
+  },
+  {
+   "name": "QRP Labs group (groups.io)",
+   "url": "https://groups.io/g/QRPLabs/rss",
+   "kind": "community",
+   "max": 10,
+   "skip": "^Re:"
+  },
+  {
+   "name": "A.R.I. - Associazione Radioamatori Italiani",
+   "url": "https://www.ari.it/?format=feed&type=rss",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "Royal Belgian Amateur Radio Union (UBA)",
+   "url": "https://www.uba.be/rss.xml",
+   "kind": "lab",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio for Non-Techies",
+   "url": "https://hamradiofornontechies.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "N0UN's Ham Radio DX Blog",
+   "url": "https://www.n0un.net/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "VE7SL - Steve - Amateur Radio Blog",
+   "url": "https://ve7sl.blogspot.com/feeds/posts/default",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "KB9VBR Antennas",
+   "url": "https://www.jpole-antenna.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "3Y0L Peter I Island DXpedition",
+   "url": "https://3y0l.com/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Zero Retries",
+   "url": "https://www.zeroretries.org/feed",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "HamDaily Newsletter",
+   "url": "https://buttondown.com/hamdaily/rss",
+   "kind": "news",
+   "max": 5
+  },
+  {
+   "name": "Palomar Engineers",
+   "url": "https://palomar-engineers.com/feed/",
+   "kind": "blog",
+   "max": 10
+  },
+  {
+   "name": "Ham Radio Workbench Podcast",
+   "url": "https://workbench.libsyn.com/rss",
+   "kind": "podcast",
+   "max": 5
+  }
+ ],
+ "hn_queries": [
+  "ham radio",
+  "amateur radio",
+  "software defined radio"
+ ],
+ "hn_min_points": 30,
+ "html_sources": [
+  {
+   "name": "Ham Radio Deluxe blog",
+   "kind": "blog",
+   "index": "https://www.hamradiodeluxe.com/blog/",
+   "prefix": "/blog/",
+   "undated": true,
+   "since": "2026-01-01"
+  }
+ ],
+ "github_topics": [
+  "ham-radio",
+  "amateur-radio"
+ ],
+ "github_min_stars": 50,
+ "web_sources": [
+  {
+   "name": "SolarHam",
+   "parser": "solarham",
+   "url": "https://www.solarham.com/news_current_month.htm",
+   "kind": "research",
+   "max": 10,
+   "every": 4,
+   "slot": 1
+  },
+  {
+   "name": "425 DX News",
+   "parser": "425dxn",
+   "url": "https://groups.google.com/g/425eng",
+   "kind": "news",
+   "max": 40,
+   "every": 8,
+   "slot": 2
+  },
+  {
+   "name": "The ARRL Letter",
+   "parser": "arrl_letter",
+   "url": "https://www.arrl.org/arrlletter",
+   "kind": "lab",
+   "max": 40,
+   "every": 16,
+   "slot": 3
+  },
+  {
+   "name": "FCC filings (Federal Register)",
+   "parser": "fedreg",
+   "url": "https://www.federalregister.gov/",
+   "kind": "lab",
+   "max": 10,
+   "every": 8,
+   "slot": 5,
+   "protect": true
+  }
+ ]
+}

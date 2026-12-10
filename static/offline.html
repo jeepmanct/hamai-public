@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Offline · HamAI</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1a1d23;--mut:#667085;--line:#e4e7ec;--acc:#4f46e5}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#171a21;--fg:#e8eaf0;--mut:#9aa3b2;--line:#262b36;--acc:#8b93ff}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;padding:24px}
+main{max-width:360px;text-align:center}
+.ic{width:72px;height:72px;margin:0 auto 18px;border-radius:50%;background:color-mix(in srgb,var(--acc) 14%,var(--card));color:var(--acc);display:grid;place-items:center}
+h1{font-size:21px;margin:0 0 6px}p{color:var(--mut);margin:0 0 18px}
+button{border:0;background:var(--acc);color:#fff;border-radius:999px;padding:12px 26px;font:inherit;font-weight:600;cursor:pointer;min-height:46px}
+small{display:block;margin-top:16px;color:var(--mut);font-size:13px}
+</style></head><body><main>
+<div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/><path d="M3 3l18 18"/></svg></div>
+<h1>You're offline</h1>
+<p>The Signal Deck can't reach your Raspberry Pi right now. Pages you've opened before are kept on this device and show up automatically.</p>
+<button onclick="location.reload()">Try again</button>
+<small>Check that Tailscale is connected, then retry.</small>
+</main></body></html>
